@@ -8,24 +8,34 @@ feature: Performance Monitoring
 role: User
 level: Intermediate
 exl-id: 7a0cd10a-24e6-44d1-842c-2067bfbac838
-TQID: https://experienceleague.adobe.com/p90XYfq1xHy3wLT6XX8itIHZer0Ix3FS6aq2r2u2HhI
+TQID: 'https://experienceleague.adobe.com/p90XYfq1xHy3wLT6XX8itIHZer0Ix3FS6aq2r2u2HhI'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
+    internal-label: Campaigns
+  - id: c5474392-5419-4296-9e41-f6f4ce4f6e9b
+    internal-label: Administration
+subfeature_v2:
+  - id: c03a11ff-bdf9-4e5b-b279-f468b4293464
+    internal-label: Performance Monitoring
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Optimization
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 1166
-ht-degree: 100%
-
+source-wordcount: '1187'
+ht-degree: 79%
 ---
-
 # Versanddatum berechnen{#computing-the-sending-date}
 
 Sie können eine Formel definieren, um die Nachricht an jeden Empfänger an einem bestimmten Datum und zu einer bestimmten Uhrzeit zu senden.
@@ -38,7 +48,7 @@ Wenn E-Mails über eine neue Plattform versendet werden, sind ISPs normalerweise
 
 Um dies zu verhindern, können Sie das Datenvolumen schrittweise erhöhen, indem Sie den Versand von großen Mengen von E-Mails auf mehrere Zeitpunkte aufteilen. Dies gewährleistet eine reibungslose Anlaufphase, da die Gesamtrate ungültiger Adressen verringert wird.
 
-Sie können Ihre Ziel-Zielgruppe beliebig aufteilen und Ihren Versand beispielsweise in fünf Teilsendungen versenden. Sie senden einen ersten Batch, der 10 % Ihrer Zielgruppe entspricht, am 1. Juni um 10:00 Uhr und einen zweiten Batch 24 Stunden später mit 15 % der Zielgruppe und so weiter.
+Sie können Ihre Ziel-Zielgruppe beliebig aufteilen und Ihren Versand beispielsweise in fünf Teilsendungen versenden. Sie senden einen ersten Batch, der 10 % Ihrer Zielgruppe entspricht, am 1. Juni um 10:00 Uhr, einen zweiten Batch 24 Stunden später mit 15 % der Zielgruppe usw.
 
 Diese Abfolge kann mit einem Workflow terminiert werden.
 
@@ -52,7 +62,7 @@ Diese Abfolge kann mit einem Workflow terminiert werden.
 
    * Füllen Sie das Feld **[!UICONTROL Segmentcode]** aus: Geben Sie manuell den gewünschten Zeitpunkt für den Versand der Nachricht ein.
 
-     Beispiel: Sie möchten den ersten Batch am 1. Juni um 10:00 Uhr GMT+1 senden. Verwenden Sie das folgende Format: **`YYYY-MM-DD hh:mm:ss+tz`**.
+     Sie möchten beispielsweise den ersten Batch am 1. Juni um 10:00 Uhr GMT+1 senden. Verwenden Sie das folgende Format: **`YYYY-MM-DD hh:mm:ss+tz`**.
 
      ![](assets/send-time_opt_segment_configuration.png)
 
@@ -60,9 +70,9 @@ Diese Abfolge kann mit einem Workflow terminiert werden.
 
      Definieren Sie die nächsten Teilsendungen für die restlichen Segmente folgendermaßen:
 
-      * **2017-06-03 10:00:00+01**
-      * **2017-06-04 10:00:00+01**
-      * **2017-06-05 10:00:00+01**
+     * **2017-06-03 10:00:00+01**
+     * **2017-06-04 10:00:00+01**
+     * **2017-06-05 10:00:00+01**
 
    * Wählen Sie die Option **[!UICONTROL Segmentpopulation begrenzen]** aus.
 
@@ -128,10 +138,10 @@ Diese Abfolge kann mit einem Workflow terminiert werden.
 
    * Definieren Sie die Segmentcodes:
 
-      * 8:00 Uhr – 10:00 Uhr: **0**. Die Nachricht wird um 8:00 Uhr (Kontaktdatum) an das erste Viertel der Zielpopulation gesendet.
-      * 10:00 Uhr – 12:00 Uhr: **2**. Die Nachricht wird um 10:00 Uhr an das zweite Viertel der Zielpopulation gesendet (Kontaktdatum + 2 Stunden).
-      * 14:00 Uhr – 16:00 Uhr: **6**. Da das Callcenter zwischen 12:00 Uhr und 14:00 Uhr geschlossen ist, wird die Nachricht um 14:00 Uhr an das dritte Viertel der Zielpopulation gesendet (Kontaktdatum + 6 Stunden).
-      * 16:00 Uhr – 18:00 Uhr: **8**. Die Nachricht wird um 16:00 Uhr an das letzte Viertel der Zielpopulation gesendet (Kontaktdatum + 8 Stunden).
+     * 8:00 BIS 10:00 UHR: **0**. Die Nachricht wird um 8:00 Uhr (Kontaktdatum) an das erste Quartal der Zielpopulation gesendet.
+     * 10:00 - 12:00 UHR: **2**. Die Nachricht wird um 10:00 Uhr (Kontaktdatum + 2 Stunden) an das zweite Quartal der Zielpopulation gesendet.
+     * 14:00 - 16:00: **6**. Da das Callcenter zwischen 12:00 und 14:00 Uhr geschlossen ist, wird die Nachricht um 14:00 Uhr an das dritte Viertel der Zielpopulation gesendet (Kontaktdatum + 6 Stunden).
+     * 16:00 - 18:00: **8**. Die Nachricht wird um 16:00 Uhr (Kontaktdatum + 8 Stunden) an das letzte Quartal der Zielpopulation gesendet.
 
      >[!NOTE]
      >
@@ -149,7 +159,7 @@ Diese Abfolge kann mit einem Workflow terminiert werden.
 1. Wählen Sie **[!UICONTROL Nachrichten werden automatisch am unten spezifizierten Datum gesendet]** aus.
 1. Definieren Sie im Feld **[!UICONTROL Start des Versands am]** ein Kontaktdatum.
 
-   Wählen Sie in diesem Beispiel den 25. Mai um 8:00 Uhr aus.
+   Wählen Sie in diesem Beispiel den 25. Mai um 8:00 Uhr aus.
 
 1. Wählen Sie aus der Sedezeitoptimierungs-Dropdown-Liste **[!UICONTROL Zu einem durch eine Formel definierten Datum senden]** aus und klicken Sie auf die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]**.
 
@@ -181,7 +191,7 @@ Diese Abfolge kann mit einem Workflow terminiert werden.
 
 1. Validieren Sie Ihren Ausdruck, um ihn zu speichern. Validieren Sie die Planung, speichern Sie den Versand und starten Sie den Workflow.
 
-* Das erste Segment erhält die Nachricht am Kontaktdatum (25. Mai um 8:00 Uhr).
-* Das zweite Segment erhält die Nachricht zwei Stunden später (25. Mai um 10:00 Uhr).
-* Das dritte Segment erhält die Nachricht sechs Stunden später (25. Mai um 14:00 Uhr).
-* Das vierte Segment erhält die Nachricht acht Stunden später (25. Mai um 16:00 Uhr).
+* Das erste Segment erhält die Nachricht am Kontaktdatum (25. Mai um 8:00 Uhr).
+* Das zweite Segment erhält die Nachricht zwei Stunden später (25. Mai um 10:00 Uhr).
+* Das dritte Segment erhält die Nachricht sechs Stunden später (25. Mai um 14:00 Uhr).
+* Das vierte Segment erhält die Nachricht acht Stunden später (25. Mai, 16:00 Uhr).

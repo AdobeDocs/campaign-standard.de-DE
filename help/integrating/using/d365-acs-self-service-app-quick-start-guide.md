@@ -10,22 +10,32 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: e73e2069-e86d-4be2-bf73-22e6dc164340
-TQID: https://experienceleague.adobe.com/tVdAYIiQsxqtt8UyvRdrIBZO0EpjrPQx6lfkxHC9CSk
+TQID: 'https://experienceleague.adobe.com/tVdAYIiQsxqtt8UyvRdrIBZO0EpjrPQx6lfkxHC9CSk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: d5ef99fa-df0c-4153-bf94-105ad0724167
+    internal-label: Integrations
+subfeature_v2:
+  - id: dd99420f-367d-4a14-bbc4-5140615992c2
+    internal-label: Microsoft CRM integration
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 1099
+    internal-label: Privacy
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '1150'
 ht-degree: 100%
-
 ---
-
 # Erste Schritte mit der Selfservice-Integrationsanwendung {#gs-self-service-app}
 
 Mit der Selfservice-Integrationsanwendung zur Integration von Adobe Campaign Standard mit Microsoft Dynamics 365 erhalten Sie die Möglichkeit, Datenflüsse zu konfigurieren und festzulegen, ob und in welcher Umgebung sie ausgeführt werden sollen. Sie müssen jedoch einige Voraussetzungen erfüllen, bevor Sie die Selfservice-Integrationsanwendung verwenden können.
@@ -70,8 +80,8 @@ Anschließend können Sie mit der Verwendung des Integrations-Tools beginnen. Ge
 
 ## Bestätigung der Datenschutzanfrage {#self-service-app-acknowledgement}
 
-Wenn Sie die Self-Service-Benutzeroberfläche zum ersten Mal aufrufen, wird Ihnen die Datenschutzerklärung angezeigt. Sie müssen separat bestätigen, dass Sie Ihre Rolle bei der Bearbeitung von Datenschutzanfragen in Campaign und Microsoft Dynamics 365 verstanden haben, bevor Sie fortfahren können.
-Weitere Informationen zu Ihren Datenschutzverpflichtungen und zum Verwalten von Datenschutzanfragen finden Sie in [diesem Abschnitt](../../integrating/using/d365-acs-notices-and-recommendations.md#acs-msdyn-manage-privacy).
+Wenn Sie die Selfservice-Benutzeroberfläche zum ersten Mal aufrufen, wird Ihnen eine Datenschutzbestätigung angezeigt. Sie müssen jeweils bestätigen, dass Sie Ihre Rolle bei der Durchführung von Datenschutzanfragen in Campaign und Microsoft Dynamics 365 verstehen, bevor Sie fortfahren können.
+In [diesem Abschnitt](../../integrating/using/d365-acs-notices-and-recommendations.md#acs-msdyn-manage-privacy) erfahren Sie mehr über Ihre Verantwortung für den Datenschutz und darüber, wie Sie Datenschutzanfragen verwalten können.
 
 ## Einrichten Ihrer Anmeldedaten {#self-service-app-credentials}
 

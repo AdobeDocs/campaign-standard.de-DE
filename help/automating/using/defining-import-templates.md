@@ -4,13 +4,16 @@ description: Importvorlagen ermöglichen die Einschränkung der nötigen Einstel
 audience: automating
 content-type: reference
 topic-tags: importing-and-exporting-data
-source-git-commit: ee7539914aba9df9e7d46144e437c477a7e52168
-workflow-type: ht
-source-wordcount: '837'
+product_v2:
+  - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '841'
 ht-degree: 100%
-
 ---
-
 
 # Importvorlagen konfigurieren{#defining-import-templates}
 
@@ -25,14 +28,14 @@ Drei schreibgeschützte Vorlagen stehen standardmäßig zur Verfügung:
 * **[!UICONTROL Aktualisierung von Briefpost-Quarantänen und Versandlogs]**: Diese Vorlage dient als Grundlage für neue Importe, mit denen Briefpost-Quarantänen und -Versandlogs aktualisiert werden können. Der dieser Vorlage zugrunde liegende Workflow enthält die folgenden Aktivitäten:
 * **[!UICONTROL Datenimport]**: Diese Vorlage ermöglicht Importe, die Daten aus einer Datei zur Datenbank hinzufügen. Der dieser Vorlage zugrunde liegende Workflow enthält die folgenden Aktivitäten:
 
-   * **[!UICONTROL Datei laden]** – lädt Daten einer Datei auf den Adobe Campaign-Server.
-   * **[!UICONTROL Daten-Update]** – fügt die in der Datei enthaltenen Daten zur Datenbank hinzu.
+  * **[!UICONTROL Datei laden]** – lädt Daten einer Datei auf den Adobe Campaign-Server.
+  * **[!UICONTROL Daten-Update]** – fügt die in der Datei enthaltenen Daten zur Datenbank hinzu.
 
 * **[!UICONTROL Listenimport]**: Diese Vorlage ermöglicht Importe, die ausgehend von den Daten einer Datei Zielgruppen vom Typ **Liste** erstellen. Der dieser Vorlage zugrunde liegende Workflow enthält die folgenden Aktivitäten:
 
-   * **[!UICONTROL Datei laden]** – lädt Daten einer Datei auf den Adobe Campaign-Server.
-   * **[!UICONTROL Abstimmung]** – ordnet, wenn möglich, den importierten Daten eine Zielgruppendimension zu. Dies erlaubt im Anschluss die Erstellung einer Zielgruppe vom Typ **Liste**. Sollte die Zielgruppendimension der importierten Daten nicht bekannt sein, ist die erstellte Audience vom Typ **Datei**. Siehe [Zielgruppendimensionen und Ressourcen](../../automating/using/query.md#targeting-dimensions-and-resources).
-   * **[!UICONTROL Zielgruppe speichern]** – speichert die importierten Daten als Zielgruppe vom Typ **Liste**. Der Name der gespeicherten Zielgruppe entspricht dem Namen der importierten Datei, dem das Datum und die Uhrzeit des Imports als Suffix beigefügt werden. Beispiel: &#39;profiles_20150406_151448&#39;.
+  * **[!UICONTROL Datei laden]** – lädt Daten einer Datei auf den Adobe Campaign-Server.
+  * **[!UICONTROL Abstimmung]** – ordnet, wenn möglich, den importierten Daten eine Zielgruppendimension zu. Dies erlaubt im Anschluss die Erstellung einer Zielgruppe vom Typ **Liste**. Sollte die Zielgruppendimension der importierten Daten nicht bekannt sein, ist die erstellte Audience vom Typ **Datei**. Siehe [Zielgruppendimensionen und Ressourcen](../../automating/using/query.md#targeting-dimensions-and-resources).
+  * **[!UICONTROL Zielgruppe speichern]** – speichert die importierten Daten als Zielgruppe vom Typ **Liste**. Der Name der gespeicherten Zielgruppe entspricht dem Namen der importierten Datei, dem das Datum und die Uhrzeit des Imports als Suffix beigefügt werden. Beispiel: &#39;profiles_20150406_151448&#39;.
 
 Diese Standardvorlagen sind schreibgeschützt und für Standardbenutzer nicht sichtbar. Um eine Vorlage zu erstellen, die Benutzer verwenden können, gehen Sie folgendermaßen vor:
 
@@ -80,5 +83,5 @@ Die Importvorlage ist jetzt für Benutzer zum Hochladen von Dateien verfügbar.
 
 * [Workflows](../../automating/using/get-started-workflows.md)
 * [Datenimport und -export](../../automating/using/about-data-import-and-export.md)
-* [Beispiel: Import-Workflow-Vorlage  ](../../automating/using/creating-import-workflow-templates.md)
+* [Beispiel: Import-Workflow-Vorlage](../../automating/using/creating-import-workflow-templates.md)
 

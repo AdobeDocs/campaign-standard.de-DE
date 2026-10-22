@@ -9,38 +9,49 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: ff94f69b-3036-4103-a841-6b85feb0eb7e
-TQID: https://experienceleague.adobe.com/OuQgaZgJVeL04fw3rvn5nydbp2fOSdQOVpiFhrUcEl4
+TQID: 'https://experienceleague.adobe.com/OuQgaZgJVeL04fw3rvn5nydbp2fOSdQOVpiFhrUcEl4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
+    internal-label: Campaigns
   - id: a658c786-869b-4194-a780-2594d663adda
+    internal-label: Data management
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
+    internal-label: Integrations
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
+    internal-label: Triggers
   - id: df0d6518-6f49-46e2-b46e-3bcc513f553f
+    internal-label: Experience Manager integration
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 586
+    internal-label: Data management
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '685'
 ht-degree: 100%
-
 ---
-
 # Über die Integration von Campaign mit Experience Manager{#integrating-with-experience-manager}
 
 Durch die Integration von Adobe Campaign Standard mit Adobe Experience Manager können Sie die in Adobe Experience Manager erstellten Inhalte in E-Mails in Adobe Campaign verwenden.
 
 Auf diese Weise profitieren Sie gleichermaßen von den fortgeschrittenen Funktionen zur Inhaltsgestaltung in Adobe Experience Manager und den außerordentlichen Versand- sowie Datenverwaltungsfähigkeiten von Adobe Campaign. Bitte beachten Sie, dass Sie für aus Adobe Experience Manager importierte Inhalte keine A/B-Tests durchführen können.
 
-Adobe Campaign Standard ist mit Adobe Experience Manager 6.1, 6.2, 6.3, 6.4 und 6.5 kompatibel.In den folgenden Abschnitten finden Sie einen Überblick über die Aktionen, die Sie ausführen können. Weiterführende Informationen finden Sie in den Abschnitten [Konfiguration](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignstandard.html?lang=de) und [Vorgehensweise](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/campaign.html?lang=de) zur Integration.
+Adobe Campaign Standard ist mit Adobe Experience Manager 6.1, 6.2, 6.3, 6.4 und 6.5 kompatibel. In den folgenden Abschnitten finden Sie einen Überblick über die Aktionen, die Sie ausführen können. Weiterführende Informationen finden Sie in den Abschnitten [Konfiguration](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignstandard.html?lang=de) und [Vorgehensweise](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/campaign.html?lang=de) zur Integration.
 
 >[!NOTE]
 >
@@ -69,15 +80,15 @@ Adobe Campaign Standard ist mit Adobe Experience Manager 6.1, 6.2, 6.3, 6.4 und
 * **Vordefinierten Komponenten erleichtern Ihnen den Einstieg.**
 
   Die in Adobe Experience Manager für Adobe Campaign Standard vordefinierten Komponenten erleichtern Ihnen den Einstieg, wenn Ihre Vorlagen nicht komplex sind.
-Es gibt sieben vordefinierte Komponenten in Experience Manager, die Sie wie folgt verwenden können:
+  In Experience Manager stehen hierfür sieben vordefinierte Komponenten zur Verfügung:
 
-   * Überschrift
-   * Bild
-   * Link
-   * Scene7-Bildvorlage
-   * Zielgerichteter Verweis
-   * Text und Bild
-   * Text und Personalisierung
+  * Überschrift
+  * Bild
+  * Link
+  * Scene7-Bildvorlage
+  * Zielgerichteter Verweis
+  * Text und Bild
+  * Text und Personalisierung
 
 * **HTML für E-Mails unterscheidet sich von HTML für das Web**
 
@@ -85,12 +96,12 @@ Es gibt sieben vordefinierte Komponenten in Experience Manager, die Sie wie folg
 
 * **Heben Sie die Verknüpfung von Inhalten mit Vorlagen auf, um die Vorlagen wiederzuverwenden.**
 
-  Beim Einrichten Ihrer E-Mails in Campaign Standard und Auswählen einer Experience Manager-Vorlage können Sie nur eine Vorlage auswählen, die noch nicht mit einer anderen Kampagne verknüpft wurde. Wenn Sie den Inhalt in Adobe Experience Manager für eine Kampagne ändern und aktualisieren, kann es andernfalls passieren, dass sich dies unbeabsichtigt auf den Inhalt der anderen Kampagne auswirkt.
-Um dies zu vermeiden, können Sie die Verknüpfung der Vorlage aufheben, sobald Sie diese nicht mehr benötigen, damit Sie sie erneut verwenden können. Wählen Sie dazu einfach die Vorlage aus und klicken Sie auf **[!UICONTROL Link mit Adobe Experience Manager-Inhalten löschen]**.
+  Wenn Sie für die Einrichtung Ihrer E-Mails in Campaign Standard eine Experience Manager-Vorlage verwenden, darf diese Vorlage nicht mit einer anderen Kampagne verknüpft sein. Andernfalls würden Sie, wenn Sie den Inhalt in Adobe Experience Manager für die eine Kampagne ändern und aktualisieren, den Inhalt in der anderen Kampagne unbeabsichtigt beeinflussen.
+  Um dies zu vermeiden, können Sie die Verknüpfung der Vorlage aufheben, nachdem Sie die Vorlage verwendet haben. Wählen Sie dazu einfach die Vorlage aus und klicken Sie auf **[!UICONTROL Verknüpfung mit Adobe Experience Manager-Inhalt löschen]**.
 
 * **Erstellen Sie mit Adobe Experience Manager verschiedene Varianten von E-Mails für Adobe Campaign Standard.**
 
-  Mit dieser Integration können Sie mithilfe der Segmentierung eine E-Mail ganz einfach in mehrere Versionen umwandeln.
-Informationen zum Einrichten der Segmentierung in Adobe Experience Manager und zum Erstellen von E-Mails mit zielgerichteten Inhalten finden Sie auf dieser [Seite](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/target-adobe-campaign.html?lang=de#setting-up-segmentation-in-aem).
+  Mithilfe der Segmentierung ermöglicht es diese Integration, aus einer E-Mail mühelos mehrere Versionen erstellen.
+  Informationen zum Einrichten der Segmentierung in Adobe Experience Manager und zum Erstellen von E-Mails mit zielgerichteten Inhalten finden Sie auf dieser [Seite](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/target-adobe-campaign.html?lang=de#setting-up-segmentation-in-aem).
 
 * **Für eine erfolgreiche Synchronisierung muss der Segmentname in Experience Manager exakt mit dem Segmentnamen in Campaign übereinstimmen.**

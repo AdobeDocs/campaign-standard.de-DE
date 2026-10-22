@@ -6,13 +6,25 @@ feature: Instance Settings
 role: Admin
 level: Experienced
 exl-id: 5ff1d636-eac7-4909-be16-4f4b439b19ff
-source-git-commit: c2422ff58487b6e8251eab2508760cd201b2eebe
-workflow-type: ht
-source-wordcount: '1709'
+product_v2:
+  - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: 7f0a1ee5-eeb8-5478-a9cd-b1896f033118
+    internal-label: Instance Settings
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '1737'
 ht-degree: 100%
-
 ---
-
 # SMS-Kanal konfigurieren{#configuring-sms-channel}
 
 Für den Versand von SMS-Nachrichten muss mindestens ein externes Konto von einem Administrator im Menü **[!UICONTROL Administration]** > **[!UICONTROL Kanäle]** > **[!UICONTROL SMS]** > **[!UICONTROL SMS-Konten]** konfiguriert werden.
@@ -302,8 +314,8 @@ Die Option **[!UICONTROL Spezifisches Kodierungs-Mapping definieren]** erlaubt d
 
 * Wenn die Option **[!UICONTROL Spezifisches Kodierungs-Mapping definieren]** nicht aktiviert wurde, zeigt der Connector ein Standardverhalten:
 
-   * Er versucht, das GSM-Alphabet zu verwenden und ordnet diesem den Wert **DATA_CODING = 0** zu.
-   * Falls die Verwendung des GSM-Alphabets nicht möglich ist, verwendet er **UCS2** und ordnet den Wert **DATA_CODING = 8** zu.
+  * Er versucht, das GSM-Alphabet zu verwenden und ordnet diesem den Wert **DATA_CODING = 0** zu.
+  * Falls die Verwendung des GSM-Alphabets nicht möglich ist, verwendet er **UCS2** und ordnet den Wert **DATA_CODING = 8** zu.
 
   ![](assets/sms_data_coding.png)
 
@@ -349,6 +361,6 @@ Aus dem Abschnitt **[!UICONTROL Senden]** einer SMS-Vorlage:
 
 * Im Feld **[!UICONTROL Übermittlungsmodus]** können Sie die Versandmethode für SMS-Nachrichten festlegen:
 
-   * **[!UICONTROL Speicherung auf der SIM-Karte]**: Die Nachricht wird auf der SIM-Karte des Empfängergeräts gespeichert.
-   * **[!UICONTROL Speicherung im Mobiltelefon]**: Die Nachricht wird im internen Speicher des Empfängergeräts gespeichert.
-   * **[!UICONTROL Flash]**: Die Nachricht wird auf dem Mobilgerät des Empfängergeräts als Benachrichtigung angezeigt und verschwindet, ohne gespeichert zu werden.
+  * **[!UICONTROL Speicherung auf der SIM-Karte]**: Die Nachricht wird auf der SIM-Karte des Empfängergeräts gespeichert.
+  * **[!UICONTROL Speicherung im Mobiltelefon]**: Die Nachricht wird im internen Speicher des Empfängergeräts gespeichert.
+  * **[!UICONTROL Flash]**: Die Nachricht wird auf dem Mobilgerät des Empfängergeräts als Benachrichtigung angezeigt und verschwindet, ohne gespeichert zu werden.

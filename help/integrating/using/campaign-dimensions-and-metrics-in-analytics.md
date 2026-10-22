@@ -9,20 +9,29 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: 6516c71a-efa8-4778-82bb-10615378f985
-TQID: https://experienceleague.adobe.com/PSAzSStMFWofMteBu3jMSizD2kj1M9F7-0iO3dcugjY
+TQID: 'https://experienceleague.adobe.com/PSAzSStMFWofMteBu3jMSizD2kj1M9F7-0iO3dcugjY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: d5ef99fa-df0c-4153-bf94-105ad0724167
+    internal-label: Integrations
+subfeature_v2:
+  - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
+    internal-label: Triggers
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 322
+    internal-label: Intermediate
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '322'
 ht-degree: 100%
-
 ---
-
 # Campaign-Dimensionen und -Metriken in Analytics{#campaign-dimensions-and-metrics-in-analytics}
 
 Durch die Integration mit Adobe Analytics in Adobe Campaign können Sie jetzt die Wirkung Ihrer E-Mail-Sendungen direkt in Adobe Analytics verfolgen.
@@ -47,7 +56,7 @@ Unten finden Sie die in Analytics verfügbaren **[!UICONTROL Campaign-Dimensione
   </tr> 
   <tr> 
    <td> Versandkennung<br /> </td> 
-   <td> Interner Name des Versands, wie er in Campaign angezeigt wird.<br /> Beispielsweise ist DM1 ein wiederkehrender Versand, gemäß dem jede Woche ein untergeordneter Versand erfolgt.DM2, DM3 und DM4 werden in den ersten drei Wochen gesendet. In der Dimension "Versandkennung" werden dann die Ergebnisse für jeden Versand, also DM1 bis DM4, angezeigt. <br /> </td> 
+   <td> Interner Name des Versands, wie er in Campaign angezeigt wird.<br /> Beispielsweise ist DM1 ein wiederkehrender Versand, gemäß dem jede Woche ein untergeordneter Versand erfolgt. DM2, DM3 und DM4 werden in den ersten drei Wochen gesendet. In der Dimension "Versandkennung" werden dann die Ergebnisse für jeden Versand, also DM1 bis DM4, angezeigt. <br /> </td> 
   </tr> 
   <tr> 
    <td> Versandtitel<br /> </td> 
@@ -55,7 +64,7 @@ Unten finden Sie die in Analytics verfügbaren **[!UICONTROL Campaign-Dimensione
   </tr> 
   <tr> 
    <td> Kennung des ausgeführten Versands<br /> </td> 
-   <td> Interner Name des Versands, wie er in Campaign angezeigt wird Dies betrifft nur Sendungen, die in Campaign bereits ausgeführt wurden.<br /> Beispielsweise ist DM1 ein wiederkehrender Versand, gemäß dem jede Woche ein untergeordneter Versand erfolgt.DM2, DM3 und DM4 werden in den ersten drei Wochen gesendet. In der Dimension "Kennung des ausgeführten Versands" werden die Ergebnisse für die ausgeführten Sendungen, nämlich die untergeordneten Sendungen DM2, DM3 und DM4, aufgeführt. <br /> </td> 
+   <td> Interner Name des Versands, wie er in Campaign angezeigt wird Dies betrifft nur Sendungen, die in Campaign bereits ausgeführt wurden.<br /> Beispielsweise ist DM1 ein wiederkehrender Versand, gemäß dem jede Woche ein untergeordneter Versand erfolgt. DM2, DM3 und DM4 werden in den ersten drei Wochen gesendet. In der Dimension "Kennung des ausgeführten Versands" werden die Ergebnisse für die ausgeführten Sendungen, nämlich die untergeordneten Sendungen DM2, DM3 und DM4, aufgeführt. <br /> </td> 
   </tr> 
   <tr> 
    <td> Titel des ausgeführten Versands<br /> </td> 

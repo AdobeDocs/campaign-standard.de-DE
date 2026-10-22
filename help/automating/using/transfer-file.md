@@ -10,22 +10,32 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: 736bf3dc-96c4-4518-96f8-d9aaa46d7f84
-TQID: https://experienceleague.adobe.com/tl7zyRjRGu9XFjQbPnubDvwqTY-HV7DDPDfOdiKHSi4
+TQID: 'https://experienceleague.adobe.com/tl7zyRjRGu9XFjQbPnubDvwqTY-HV7DDPDfOdiKHSi4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: a658c786-869b-4194-a780-2594d663adda
+    internal-label: Data management
+subfeature_v2:
+  - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
+    internal-label: Workflows
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 1299
-ht-degree: 100%
-
+    internal-label: Security
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '1323'
+ht-degree: 96%
 ---
-
 # Dateiübertragung{#transfer-file}
 
 ## Beschreibung {#description}
@@ -92,7 +102,7 @@ Bei diesem Protokoll können Sie die Option **[!UICONTROL In einem externen Kont
 
 ![](assets/wkf_file_transfer_03.png)
 
-Sie können auch die Option **[!UICONTROL Schnelle Konfiguration]** auswählen. Sie müssen nur die URL in das URL-Feld eingeben.
+Sie können sich auch für die Option **[!UICONTROL Schnelle Konfiguration]** entscheiden. Sie müssen nur die URL in das URL-Feld eingeben.
 ![](assets/wkf_file_transfer_04.png)
 
 Wenn Sie das HTTP-Protokoll auswählen, sind die zusätzlichen verfügbaren Optionen **[!UICONTROL Weiterleitungen verfolgen]**, **[!UICONTROL HTTP-Rückgabecode ignorieren]** und **[!UICONTROL Empfangene HTTP-Header zur Datei hinzufügen]**.
@@ -155,7 +165,7 @@ Das Microsoft Azure Blob-Protokoll erlaubt Ihnen Zugriff auf einen Blob in einem
 ### Konfiguration mit Dateien, die auf dem Adobe Campaign-Server vorhanden sind {#files-server-configuration-wf}
 
 Das Protokoll **[!UICONTROL Auf dem Adobe Campaign-Server vorhandene Datei(en)]** entspricht dem Repository, das die abzurufenden Dateien enthält.
-Metazeichen oder Platzhalter (zum Beispiel &#42; oder ?) können zum Filtern von Dateien verwendet werden.
+Metazeichen oder Platzhalter (z. B. &#42; oder ?) Kann zum Filtern von Dateien verwendet werden.
 
 Wählen Sie aus, ob Sie einen **[!UICONTROL Dateipfad definieren]** oder einen **[!UICONTROL dynamischen Dateipfad verwenden]** möchten.
 Mit der Option **[!UICONTROL Dynamischen Dateipfad verwenden]** können Sie einen Standardausdruck und Ereignisvariablen verwenden, um den Dateinamen für die Übertragung zu personalisieren. Weitere Informationen hierzu finden Sie auf [dieser Seite](../../automating/using/customizing-workflow-external-parameters.md).

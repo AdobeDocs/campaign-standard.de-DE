@@ -10,20 +10,29 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: c3f029d7-779e-47e7-a925-1e8f672da4dd
-TQID: https://experienceleague.adobe.com/j9eu2D31Ic-nhZEk9NT4SGXYWdTpD-DAHLzJIS8ySLs
+TQID: 'https://experienceleague.adobe.com/j9eu2D31Ic-nhZEk9NT4SGXYWdTpD-DAHLzJIS8ySLs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: a658c786-869b-4194-a780-2594d663adda
+    internal-label: Data management
+subfeature_v2:
+  - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
+    internal-label: Workflows
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Intermediate
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 865
+source-wordcount: '865'
 ht-degree: 100%
-
 ---
-
 # Zielgruppe speichern{#save-audience}
 
 ## Beschreibung {#description}
@@ -51,18 +60,18 @@ Die **[!UICONTROL Zielgruppe-speichern]**-Aktivität wird in erster Linie verwen
 
    * **[!UICONTROL Existierende Zielgruppe aktualisieren]** – wählen Sie mithilfe der Dropdown-Liste eine existierende Zielgruppe aus und definieren Sie die Art der Aktualisierung:
 
-      * **[!UICONTROL Zielgruppe-Inhalt durch die neuen Daten ersetzen]** – der gesamte Zielgruppe-Inhalt wird ersetzt. die zuvor enthaltenen Daten gehen verloren. Nur die in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten werden beibehalten.
-      * **[!UICONTROL Zielgruppe-Inhalt mit den neuen Daten ergänzen]** – bereits in der Zielgruppe enthaltene Daten werden beibehalten und mit den in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten ergänzt.
+     * **[!UICONTROL Zielgruppe-Inhalt durch die neuen Daten ersetzen]** – der gesamte Zielgruppe-Inhalt wird ersetzt. die zuvor enthaltenen Daten gehen verloren. Nur die in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten werden beibehalten.
+     * **[!UICONTROL Zielgruppe-Inhalt mit den neuen Daten ergänzen]** – bereits in der Zielgruppe enthaltene Daten werden beibehalten und mit den in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten ergänzt.
 
    * **[!UICONTROL Neue Zielgruppe erstellen und aktualisieren]** – geben Sie den Namen der Zielgruppe an und wählen Sie den Aktualisierungstyp aus. Die Zielgruppe wird erstellt, sofern sie nicht bereits existiert. Falls sie bereits existiert, wird sie entsprechend dem ausgewählten Modus aktualisiert:
 
-      * **[!UICONTROL Zielgruppe-Inhalt durch die neuen Daten ersetzen]** – der gesamte Zielgruppe-Inhalt wird ersetzt. die zuvor enthaltenen Daten gehen verloren. Nur die in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten werden beibehalten.
+     * **[!UICONTROL Zielgruppe-Inhalt durch die neuen Daten ersetzen]** – der gesamte Zielgruppe-Inhalt wird ersetzt. die zuvor enthaltenen Daten gehen verloren. Nur die in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten werden beibehalten.
 
-        Achtung, bei dieser Option werden Zielgruppendimension und -typ der aktualisierten Audience gelöscht.
+       Achtung, bei dieser Option werden Zielgruppendimension und -typ der aktualisierten Audience gelöscht.
 
-      * **[!UICONTROL Zielgruppe-Inhalt mit den neuen Daten ergänzen]** – bereits in der Zielgruppe enthaltene Daten werden beibehalten und mit den in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten ergänzt.
+     * **[!UICONTROL Zielgruppe-Inhalt mit den neuen Daten ergänzen]** – bereits in der Zielgruppe enthaltene Daten werden beibehalten und mit den in der eingehenden Transition an die Zielgruppe-speichern-Aktivität übermittelten Daten ergänzt.
 
-        Achtung, bei dieser Option wird ein Fehler ausgelöst, wenn Zielgruppendimension oder -typ der aktualisierten Zielgruppe nicht mit der aktuellen Konfiguration des Workflows kompatibel sind. Es ist beispielsweise nicht möglich, eine Zielgruppe vom Typ Datei mit Profilen zu ergänzen, die aus einer Abfrage hervorgehen.
+       Achtung, bei dieser Option wird ein Fehler ausgelöst, wenn Zielgruppendimension oder -typ der aktualisierten Zielgruppe nicht mit der aktuellen Konfiguration des Workflows kompatibel sind. Es ist beispielsweise nicht möglich, eine Zielgruppe vom Typ Datei mit Profilen zu ergänzen, die aus einer Abfrage hervorgehen.
 
    * **[!UICONTROL Neue Zielgruppe erstellen]** – geben Sie den Namen der zu erstellenden Zielgruppe an. Der Zielgruppe-Titel wird automatisch mit dem Datum und der Uhrzeit der Erstellung ergänzt. Auf diese Weise wird gewährleistet, dass bei jeder Ausführung des Workflows eindeutige Titel erzeugt werden.
    * **[!UICONTROL In der Adobe Experience Cloud freigeben]** - wählen Sie diese Option, wenn Sie Zielprofile ausgewählt haben und Sie diese in die Adobe Experience Cloud exportieren möchten. Wählen Sie dann eine bereits existierende freigegebene Zielgruppe aus bzw. erstellen Sie eine neue.

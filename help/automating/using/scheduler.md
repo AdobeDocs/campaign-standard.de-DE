@@ -10,20 +10,29 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: 39f7b216-b3cd-4aa6-b5df-23e6805076df
-TQID: https://experienceleague.adobe.com/pOXtN7OIlZSZTe5WWHJjiSuX56sS5pGojHp79GWgRP4
+TQID: 'https://experienceleague.adobe.com/pOXtN7OIlZSZTe5WWHJjiSuX56sS5pGojHp79GWgRP4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: a658c786-869b-4194-a780-2594d663adda
+    internal-label: Data management
+subfeature_v2:
+  - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
+    internal-label: Workflows
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Intermediate
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 949
+source-wordcount: '949'
 ht-degree: 100%
-
 ---
-
 # Planung{#scheduler}
 
 ## Beschreibung {#description}
@@ -76,19 +85,19 @@ Beim Entwerfen eines geplanten Workflows, der mehrere Aktivitäten umfasst, müs
 
    * Um den Workflow täglich auszuführen, aktivieren Sie die Option **[!UICONTROL Periodisch]** und konfigurieren Sie dann die Ausführungshäufigkeit:
 
-      1. Geben Sie im Feld **[!UICONTROL Ausführungsintervall (z. B. alle 2h)]** das Intervall an, in dem der Workflow jeweils ausgeführt werden soll (z. B. alle 30 Minuten, alle 2 Stunden).
+     1. Geben Sie im Feld **[!UICONTROL Ausführungsintervall (z. B. alle 2h)]** das Intervall an, in dem der Workflow jeweils ausgeführt werden soll (z. B. alle 30 Minuten, alle 2 Stunden).
 
-         >[!NOTE]
-         >
-         >Diese Option ermöglicht auch eine tägliche, monatliche oder jährliche Ausführungsfrequenz. Beachten Sie, dass der Workflow in diesem Fall nicht mehrmals täglich ausgeführt wird, sondern in Abhängigkeit von der in diesem Feld festgelegten Häufigkeit.
-         >
-         > Wenn Ihr Workflow nicht mehrere Ausführungen innerhalb eines Tages erfordert, sondern stattdessen täglich, monatlich oder jährlich ausgeführt werden muss, empfiehlt es sich, die Optionen **[!UICONTROL Täglich]**, **[!UICONTROL Monatlich]** bzw. **[!UICONTROL Jährlich]** zu verwenden, die in der Dropdown-Liste **[!UICONTROL Ausführungsfrequenz]** verfügbar sind.
+        >[!NOTE]
+        >
+        >Diese Option ermöglicht auch eine tägliche, monatliche oder jährliche Ausführungsfrequenz. Beachten Sie, dass der Workflow in diesem Fall nicht mehrmals täglich ausgeführt wird, sondern in Abhängigkeit von der in diesem Feld festgelegten Häufigkeit.
+        >
+        > Wenn Ihr Workflow nicht mehrere Ausführungen innerhalb eines Tages erfordert, sondern stattdessen täglich, monatlich oder jährlich ausgeführt werden muss, empfiehlt es sich, die Optionen **[!UICONTROL Täglich]**, **[!UICONTROL Monatlich]** bzw. **[!UICONTROL Jährlich]** zu verwenden, die in der Dropdown-Liste **[!UICONTROL Ausführungsfrequenz]** verfügbar sind.
 
-      1. Definieren Sie in den Feldern **[!UICONTROL Startzeit]**/**[!UICONTROL Endzeit]** wann die Workflow-Ausführung beginnen und enden soll.
+     1. Definieren Sie in den Feldern **[!UICONTROL Startzeit]**/**[!UICONTROL Endzeit]** wann die Workflow-Ausführung beginnen und enden soll.
 
-         Wenn keine Endzeit angegeben ist, wird die Ausführung um Mitternacht (00:00:00 Uhr) beendet und die nächste Ausführung beginnt am nächsten Tag zur angegebenen Startzeit.
+        Wenn keine Endzeit angegeben ist, wird die Ausführung um Mitternacht (00:00:00 Uhr) beendet und die nächste Ausführung beginnt am nächsten Tag zur angegebenen Startzeit.
 
-      1. Wählen Sie im Feld **[!UICONTROL Startdatum]** das Datum aus, an dem die erste Ausführung beginnen soll.
+     1. Wählen Sie im Feld **[!UICONTROL Startdatum]** das Datum aus, an dem die erste Ausführung beginnen soll.
 
    Im folgenden Beispiel wird die Aktivität so konfiguriert, dass der Workflow ab dem 1. März alle 2 Stunden zwischen 8 und 17 Uhr ausgeführt wird.
 
