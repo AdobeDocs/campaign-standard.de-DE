@@ -9,20 +9,32 @@ old-role: Data Architect
 role: Developer
 level: Experienced
 exl-id: f8e7eb96-9541-4d28-9d8d-f06af822debd
-TQID: https://experienceleague.adobe.com/3WJ46WcDxxGM-6Cx6Owk-p0z6J4k6KVRx8TqdbKFz9c
+TQID: 'https://experienceleague.adobe.com/3WJ46WcDxxGM-6Cx6Owk-p0z6J4k6KVRx8TqdbKFz9c'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: a658c786-869b-4194-a780-2594d663adda
+    internal-label: Data management
+subfeature_v2:
+  - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
+    internal-label: Workflows
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 690
+    internal-label: Administration
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '690'
 ht-degree: 100%
-
 ---
-
 # Exportieren/Importieren benutzerdefinierter Ressourcen {#exporting-importing-custom-resources}
 
 Das Ziel dieser kurzen Einführung besteht darin, den Export und Import eines Pakets mit benutzerdefinierten Ressourcen aus einer Entwicklungsumgebung in eine Produktionsumgebung zu zeigen.
@@ -113,7 +125,7 @@ Das generierte Paket ist im Ordner „Downloads“ verfügbar. Der Name der ZIP-
 
 1. Loggen Sie sich in die **Zielinstanz** ein, in die Sie die gerade erstellten Packages importieren möchten.
 1. Gehen Sie zum Menü **[!UICONTROL Administration]** / **[!UICONTROL Bereitstellung]** / **[!UICONTROL Package-Importe]**, um ein neues Package zum Import der aus dem ersten Export hervorgehenden Datei zu erstellen.
-1. Ziehen Sie die **Strukturdatei** in den dafür vorgesehenen Bereich.Die akzeptierten Formate sind ZIP oder XML.
+1. Ziehen Sie die **Strukturdatei** in den dafür vorgesehenen Bereich. Die akzeptierten Formate sind ZIP oder XML.
 
    ![](assets/cusresources_import2.png)
 
@@ -139,7 +151,7 @@ Der Schritt ist hier ebenfalls in zwei Etappen unterteilt: den Package-Import un
 ### Package importieren {#importing-the-data-package}
 
 1. Gehen Sie zum Menü **[!UICONTROL Administration]** / **[!UICONTROL Bereitstellung]** / **[!UICONTROL Package-Importe]**, um ein neues Package zum Import der die Daten enthaltenden Datei zu erstellen.
-1. Verschieben Sie die Datendatei per Drag-and-Drop in den dafür vorgesehenen Bereich.Die akzeptierten Formate sind ZIP oder XML.
+1. Verschieben Sie die Datendatei per Drag-and-Drop in den dafür vorgesehenen Bereich. Die akzeptierten Formate sind ZIP oder XML.
 1. Ändern Sie den Titel z. B. in &quot;Daten importieren&quot; und wählen Sie **[!UICONTROL Speichern]** aus.
 1. Verwenden Sie die Schaltfläche **[!UICONTROL Import starten]**.
 

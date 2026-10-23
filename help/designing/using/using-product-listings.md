@@ -4,29 +4,41 @@ description: Erfahren Sie, wie Sie Produktlisten in Transaktionsnachrichten verw
 audience: designing
 content-type: reference
 topic-tags: editing-email-content
-context-tags: null
+context-tags:
 feature: Email Design
 role: User
 level: Intermediate
 exl-id: 3c8ddd46-05b4-4414-ab2e-052d60da09e5
-TQID: https://experienceleague.adobe.com/dkHLMJ1OU3-chsOAaZbooc0tbLI8dmNENuUnEApEVS8
+TQID: 'https://experienceleague.adobe.com/dkHLMJ1OU3-chsOAaZbooc0tbLI8dmNENuUnEApEVS8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: b631758a-142d-425f-b9aa-f756d85cb979
+    internal-label: Campaign Email Designer
+subfeature_v2:
+  - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
+    internal-label: Email design
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Personalization
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 944
-ht-degree: 100%
-
+source-wordcount: '947'
+ht-degree: 97%
 ---
-
 # Produktlisten in Transaktionsnachrichten verwenden {#using-product-listings}
 
 >[!IMPORTANT]
@@ -56,7 +68,7 @@ Damit Sie eine Produktliste in einer Transaktionsnachricht verwenden können, m�
 
    ![](assets/message-center_loop_create.png)
 
-   Die Strukturkomponente ist durch einen orangefarbenen Rahmen hervorgehoben und die Einstellungsoptionen für **[!UICONTROL Produktliste]** sind auf der linken Seite geöffnet.
+   Die Strukturkomponente wird durch einen orangen Rahmen hervorgehoben und die Einstellungsoptionen für **[!UICONTROL Produktliste]** werden auf der linken Seite geöffnet.
 
    ![](assets/message-center_loop_palette.png)
 
@@ -67,7 +79,7 @@ Damit Sie eine Produktliste in einer Transaktionsnachricht verwenden können, m�
 
    >[!NOTE]
    >
-   >Die Option **[!UICONTROL Spalte]** ist nur bei Verwendung einer mehrspaltigen Strukturkomponente verfügbar (**[!UICONTROL 2:2 Spalte]**, **[!UICONTROL 3:3 Spalte]** und **[!UICONTROL 4:4 Spalte]**). Füllen Sie bei der Bearbeitung der Produktliste nur die erste Spalte aus. Die anderen Spalten werden nicht berücksichtigt. Weiterführende Informationen zur Auswahl von Strukturkomponenten finden Sie unter [E-Mail-Aufbau definieren](../../designing/using/designing-from-scratch.md#defining-the-email-structure).
+   >Die Option **[!UICONTROL Spalte]** ist nur bei Verwendung einer mehrspaltigen Strukturkomponente verfügbar (**[!UICONTROL 2:2-Spalte]**, **[!UICONTROL 3:3-Spalte]** und **[!UICONTROL 4:4-Spalte]** ). Füllen Sie bei der Bearbeitung der Produktliste nur die erste Spalte aus. Die anderen Spalten werden nicht berücksichtigt. Weiterführende Informationen zur Auswahl von Strukturkomponenten finden Sie unter [E-Mail-Aufbau definieren](../../designing/using/designing-from-scratch.md#defining-the-email-structure).
 
 1. Wählen Sie die Datenkollektion aus, die Sie erstellt haben, als Sie das mit der Transaktionsnachricht in Verbindung stehende Ereignis konfiguriert haben. Sie finden sie im Knoten **[!UICONTROL Kontext]** > **[!UICONTROL Echtzeit-Ereignis]** > **[!UICONTROL Ereignis-Kontext]**.
 

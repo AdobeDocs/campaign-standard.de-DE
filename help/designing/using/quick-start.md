@@ -8,24 +8,32 @@ feature: Email Design
 role: User
 level: Beginner
 exl-id: 47f53290-2190-4181-bcd5-e60287189c41
-TQID: https://experienceleague.adobe.com/0eUMMX7vLCR8uHV45WX3u-XfExReU0HLhunWZ1ho-X0
+TQID: 'https://experienceleague.adobe.com/0eUMMX7vLCR8uHV45WX3u-XfExReU0HLhunWZ1ho-X0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
 feature_v2:
   - id: b631758a-142d-425f-b9aa-f756d85cb979
+    internal-label: Campaign Email Designer
+subfeature_v2:
+  - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
+    internal-label: Email design
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Personalization
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 951
+source-wordcount: '955'
 ht-degree: 100%
-
 ---
-
 # Erste Schritte mit Email Designer {#quick-start}
 
 Email Designer bietet vier Möglichkeiten zum Erstellen von E-Mails.
@@ -85,27 +93,27 @@ Sie können Ihrer E-Mail verschiedene Inhaltskomponenten wie Bild, Text und Scha
 
 * **Bild**
 
-   1. Ziehen Sie aus **Inhaltskomponenten** die Bildkomponente in eine Ihrer Strukturkomponenten.
-   1. Klicken Sie auf **Durchsuchen**.
-   1. Wählen Sie die gewünschte Bilddatei aus Ihrem Dateisystem aus.
+  1. Ziehen Sie aus **Inhaltskomponenten** die Bildkomponente in eine Ihrer Strukturkomponenten.
+  1. Klicken Sie auf **Durchsuchen**.
+  1. Wählen Sie die gewünschte Bilddatei aus Ihrem Dateisystem aus.
 
   ![](assets/browse-image-quick-start.png)
 
 * **Text mit Personalisierung**
 
-   1. Ziehen Sie aus **Inhaltskomponenten** die Textkomponente in eine Ihrer Strukturkomponenten.
-   1. Klicken Sie auf die Komponente und geben Sie den gewünschten Text ein.
-   1. Zum Hinzufügen eines Personalisierungsfelds klicken Sie in der Symbolleiste auf **Personalisierungsfeld einfügen**.
-   1. Wählen Sie das gewünschte Feld aus, zum Beispiel „Vorname“.
+  1. Ziehen Sie aus **Inhaltskomponenten** die Textkomponente in eine Ihrer Strukturkomponenten.
+  1. Klicken Sie auf die Komponente und geben Sie den gewünschten Text ein.
+  1. Zum Hinzufügen eines Personalisierungsfelds klicken Sie in der Symbolleiste auf **Personalisierungsfeld einfügen**.
+  1. Wählen Sie das gewünschte Feld aus, zum Beispiel „Vorname“.
 
   ![](assets/edit-text-quick-start.png)
 
 * **HTML**
 
-   1. Ziehen Sie aus **Inhaltskomponenten** die HTML-Komponente in eine Ihrer Strukturkomponenten.
-   1. Klicken Sie auf **Quellcode anzeigen**.
-   1. Geben Sie den gewünschten HTML-Inhalt ein.
-   1. Klicken Sie auf **Speichern**.
+  1. Ziehen Sie aus **Inhaltskomponenten** die HTML-Komponente in eine Ihrer Strukturkomponenten.
+  1. Klicken Sie auf **Quellcode anzeigen**.
+  1. Geben Sie den gewünschten HTML-Inhalt ein.
+  1. Klicken Sie auf **Speichern**.
 
   ![](assets/html-component-source-code.png)
 

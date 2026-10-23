@@ -8,29 +8,42 @@ feature: Proofs
 role: User
 level: Beginner
 exl-id: dc8bd1d3-e199-4901-9b1f-7b485879897d
-TQID: https://experienceleague.adobe.com/P2rZ9NJ2p1UsYgUHtLDpqTc3wiqc3Ac1Cyi1WvymVqc
+TQID: 'https://experienceleague.adobe.com/P2rZ9NJ2p1UsYgUHtLDpqTc3wiqc3Ac1Cyi1WvymVqc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
 feature_v2:
   - id: c5474392-5419-4296-9e41-f6f4ce4f6e9b
+    internal-label: Administration
+  - id: c858a28b-ea19-49b0-8d48-828717fad89c
+    internal-label: Prepare and test messages
 subfeature_v2:
   - id: b5852c32-876b-41ae-92a7-9f588865ae52
+    internal-label: Best practices
   - id: ca3c1dd6-bdd2-41a9-bc5a-e35f5cca9e63
+    internal-label: Application settings
+  - id: 458b98fa-9d41-55f3-9c8e-3aeb5c95457a
+    internal-label: Proofs
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Administration
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 2312
+source-wordcount: '2312'
 ht-degree: 100%
-
 ---
-
 # Warnungen bei Zustellproblemen erhalten{#receiving-alerts-when-failures-happen}
 
 ## Über Versandwarnungen {#about-delivery-alerting}
@@ -247,41 +260,41 @@ Hier sind einige mögliche Gründe für den Erhalt von Warnungsbenachrichtigunge
 
 * **[!UICONTROL Fehlgeschlagene Sendungen]**: In dieser Bedingung werden Sie über alle Sendungen mit einem Fehlerstatus informiert. Die möglichen Gründe:
 
-   * Ein Problem mit dem Versand-Server (MTA, Message Transfer Agent)
-   * Eine Zeitüberschreitung bei der Verbindung zwischen dem Versand-Server von Adobe Campaign und dem Empfangs-Server
-   * Ein Problem bei der Zustellbarkeit
-   * Ein fehlerhafter Workflow
+  * Ein Problem mit dem Versand-Server (MTA, Message Transfer Agent)
+  * Eine Zeitüberschreitung bei der Verbindung zwischen dem Versand-Server von Adobe Campaign und dem Empfangs-Server
+  * Ein Problem bei der Zustellbarkeit
+  * Ein fehlerhafter Workflow
 
   Wenn der Versand durch einen Workflow ausgelöst wird, prüfen Sie, ob der Workflow korrekt gestartet wurde. Weiterführende Informationen dazu finden Sie unter [Workflow ausführen](../../automating/using/about-workflow-execution.md). Sollten die Probleme fortbestehen, wenden Sie sich an Ihren Adobe Campaign-Administrator.
 
 * **[!UICONTROL Sendungen mit fehlgeschlagener Vorbereitung]**: Bei der Versandvorbereitung kann in folgenden Fällen ein Fehler auftreten:
 
-   * Im Versand fehlt der Betreff.
-   * Die Personalisierungsfelder enthalten falsche Syntax.
-   * Die Zielgruppe fehlt.
-   * Der Versand übersteigt das Größenlimit.
+  * Im Versand fehlt der Betreff.
+  * Die Personalisierungsfelder enthalten falsche Syntax.
+  * Die Zielgruppe fehlt.
+  * Der Versand übersteigt das Größenlimit.
 
   Weiterführende Informationen dazu finden Sie im Abschnitt [Versandvorbereitung](../../sending/using/preparing-the-send.md). Diese Fehler werden jedoch normalerweise während der Nachrichtenanalyse erkannt. Näheres dazu finden Sie unter [Kontrollregeln](../../sending/using/control-rules.md).
 
 * Mögliche Gründe für die Warnung **[!UICONTROL Versand mit zu hoher Softbounce-Fehlerrate]** sind:
 
-   * Der Server des Empfängers ist ausgefallen.
-   * Das Postfach des Empfängers ist voll.
+  * Der Server des Empfängers ist ausgefallen.
+  * Das Postfach des Empfängers ist voll.
 
   Weitere Informationen erhalten Sie in den Tabs **[!UICONTROL Ausschlusslogs]** und **[!UICONTROL Ausschlussgründe]** des Versandlogs. Siehe [Ausschlusslogs](../../sending/using/monitoring-a-delivery.md#exclusion-logs).
 
   Mögliche Gründe für die Warnung **[!UICONTROL Versand mit zu hoher Hardbounce-Fehlerrate]** sind:
 
-   * Der Empfänger wird auf die Blockierungsliste gesetzt, was bedeutet, dass er nicht mehr kontaktiert werden möchte.
-   * Die E-Mail-Adresse des Empfängers existiert nicht.
-   * Die Domain des Empfängers existiert nicht.
-   * Der Server des Empfängers blockiert die Zustellung.
+  * Der Empfänger wird auf die Blockierungsliste gesetzt, was bedeutet, dass er nicht mehr kontaktiert werden möchte.
+  * Die E-Mail-Adresse des Empfängers existiert nicht.
+  * Die Domain des Empfängers existiert nicht.
+  * Der Server des Empfängers blockiert die Zustellung.
 
   Um Soft- und Hardbounce-Fehler zu vermeiden, folgen Sie den unten stehenden Empfehlungen:
 
-   * Erstellen Sie Filter-Typologieregeln, um einen Teil der Zielgruppe während der Versandanalyse auszuschließen, wie etwa Empfänger in Quarantäne. Näheres dazu finden Sie unter [Filterregel erstellen](../../sending/using/filtering-rules.md).
-   * Aktualisieren Sie regelmäßig Ihre Kundendatenbank, um eine gute Quarantäneverwaltung zu gewährleisten. Näheres dazu erfahren Sie unter [Über Quarantänen](../../sending/using/understanding-quarantine-management.md#about-quarantines).
-   * Im Allgemeinen sollten Sie versuchen, die Zustellbarkeit möglichst zu verbessern. Näheres dazu finden Sie in der Dokumentation von Adobe Campaign im Abschnitt [Zustellbarkeit](../../sending/using/about-deliverability.md). Wenden Sie sich außerdem an Ihren Adobe Campaign-Administrator um Hilfe.
+  * Erstellen Sie Filter-Typologieregeln, um einen Teil der Zielgruppe während der Versandanalyse auszuschließen, wie etwa Empfänger in Quarantäne. Näheres dazu finden Sie unter [Filterregel erstellen](../../sending/using/filtering-rules.md).
+  * Aktualisieren Sie regelmäßig Ihre Kundendatenbank, um eine gute Quarantäneverwaltung zu gewährleisten. Näheres dazu erfahren Sie unter [Über Quarantänen](../../sending/using/understanding-quarantine-management.md#about-quarantines).
+  * Im Allgemeinen sollten Sie versuchen, die Zustellbarkeit möglichst zu verbessern. Näheres dazu finden Sie in der Dokumentation von Adobe Campaign im Abschnitt [Zustellbarkeit](../../sending/using/about-deliverability.md). Wenden Sie sich außerdem an Ihren Adobe Campaign-Administrator um Hilfe.
 
 * **[!UICONTROL Sendungen mit lange ausstehendem Start]**: Normalerweise bedeutet das, dass es ein Problem auf MTA-Ebene gibt (Message Transfer Agent). Der Prozess wartet auf die Verfügbarkeit von Ressourcen. Möglicherweise wurde der MTA noch nicht gestartet.
 

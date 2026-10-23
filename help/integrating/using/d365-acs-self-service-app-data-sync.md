@@ -10,22 +10,32 @@ old-role: Data Architect
 role: Developer
 level: Intermediate
 exl-id: 66623c76-96aa-45cd-9637-19d8a9732c04
-TQID: https://experienceleague.adobe.com/rEACKEIILPxKSh-KZ8bFkXqt1MvmffvCTbb2IaJhQ0I
+TQID: 'https://experienceleague.adobe.com/rEACKEIILPxKSh-KZ8bFkXqt1MvmffvCTbb2IaJhQ0I'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
+feature_v2:
+  - id: d5ef99fa-df0c-4153-bf94-105ad0724167
+    internal-label: Integrations
+subfeature_v2:
+  - id: dd99420f-367d-4a14-bbc4-5140615992c2
+    internal-label: Microsoft CRM integration
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
-workflow-type: ht
-source-wordcount: 2005
+    internal-label: Email marketing
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
+workflow-type: tm+mt
+source-wordcount: '2021'
 ht-degree: 100%
-
 ---
-
 # Daten synchronisieren
 
 Sie können Tabellen von Microsoft Dynamics 365 mit Campaign und Campaign-Marketing-Metriken mit Microsoft Dynamics 365 synchronisieren. Die Synchronisation wird durch drei dedizierte technische Workflows ausgeführt: **[!UICONTROL Microsoft Dynamics 365 zu Campaign]**, **[!UICONTROL Campaign zu Microsoft Dynamics 365]**, **[!UICONTROL Opt-in/Opt-out]**. [Weitere Informationen finden Sie in diesem Abschnitt.](../../integrating/using/d365-acs-self-service-app-workflows.md)
@@ -48,25 +58,25 @@ Hier finden Sie eine Beschreibung der einzelnen Spalten in dieser Tabelle:
 
 * **[!UICONTROL AKTIONEN]**: Nachfolgend sind mögliche Aktionen aufgeführt:
 
-   * Klicken Sie auf das Symbol **[!UICONTROL Bearbeiten]**, um dieses Mapping zu bearbeiten.
+  * Klicken Sie auf das Symbol **[!UICONTROL Bearbeiten]**, um dieses Mapping zu bearbeiten.
 
-   * Verwenden Sie das Symbol **[!UICONTROL Löschen]**, um ein Tabellen-Mapping zu löschen.
+  * Verwenden Sie das Symbol **[!UICONTROL Löschen]**, um ein Tabellen-Mapping zu löschen.
 
-   * Klicken Sie auf das Symbol **[!UICONTROL Daten erneut abspielen]**, um alle Daten in der Microsoft Dynamics 365-Tabelle erneut zu synchronisieren. Normalerweise synchronisiert die Integrationsanwendung nur die Daten in Microsoft Dynamics 365, die kürzlich geändert wurden.  In einigen Fällen (z. B. wenn Sie eine Änderung vorgenommen oder einen Fehler gemacht haben) möchten Sie jedoch möglicherweise, dass alle Daten erneut synchronisiert werden.  Klicken Sie in diesen Fällen auf diese Schaltfläche. Beim nächsten Anhalten/Starten des Workflows **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** beginnt dann die Synchronisation Ihrer Daten.
+  * Klicken Sie auf das Symbol **[!UICONTROL Daten erneut abspielen]**, um alle Daten in der Microsoft Dynamics 365-Tabelle erneut zu synchronisieren. Normalerweise synchronisiert die Integrationsanwendung nur die Daten in Microsoft Dynamics 365, die kürzlich geändert wurden.  In einigen Fällen (z. B. wenn Sie eine Änderung vorgenommen oder einen Fehler gemacht haben) möchten Sie jedoch möglicherweise, dass alle Daten erneut synchronisiert werden.  Klicken Sie in diesen Fällen auf diese Schaltfläche. Beim nächsten Anhalten/Starten des Workflows **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** beginnt dann die Synchronisation Ihrer Daten.
 
-     Wenn Sie auf die Schaltfläche **[!UICONTROL Daten erneut abspielen]** klicken und die Prüfungen erfolgreich sind, wird das Symbol deaktiviert. Dies bedeutet, dass die Daten für dieses Tabellen-Mapping-Paar bei der nächsten Ausführung des Workflows **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** erneut synchronisiert werden.
+    Wenn Sie auf die Schaltfläche **[!UICONTROL Daten erneut abspielen]** klicken und die Prüfungen erfolgreich sind, wird das Symbol deaktiviert. Dies bedeutet, dass die Daten für dieses Tabellen-Mapping-Paar bei der nächsten Ausführung des Workflows **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** erneut synchronisiert werden.
 
-     Sie können die Daten nicht erneut abspielen, wenn Folgendes zutrifft:
+    Sie können die Daten nicht erneut abspielen, wenn Folgendes zutrifft:
 
-      * Die Metrik „Rückstand“ enthält 2.000.000 (oder mehr) Elemente, die mit dem Workflow **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** verknüpft sind (auf der Seite **[!UICONTROL Workflows]** angezeigt).
-      * Die Microsoft Dynamics 365-Tabelle enthält 2.000.000 oder mehr Datensätze.
+    * Die Metrik „Rückstand“ enthält 2.000.000 (oder mehr) Elemente, die mit dem Workflow **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** verknüpft sind (auf der Seite **[!UICONTROL Workflows]** angezeigt).
+    * Die Microsoft Dynamics 365-Tabelle enthält 2.000.000 oder mehr Datensätze.
 
-     Die Anzahl der Datensätze, die erneut synchronisiert werden müssen, variiert. Wenn Sie eine große Anzahl von Datensätzen haben, kann es einige Zeit dauern, bis der Synchronisationsvorgang abgeschlossen ist. Während die Integrationsanwendung den Synchronisationsvorgang abschließt, können Sie in der Metrik **[!UICONTROL Rückstand]** auf der Seite **[!UICONTROL Workflows]** entsprechende Informationen abrufen.
+    Die Anzahl der Datensätze, die erneut synchronisiert werden müssen, variiert. Wenn Sie eine große Anzahl von Datensätzen haben, kann es einige Zeit dauern, bis der Synchronisationsvorgang abgeschlossen ist. Während die Integrationsanwendung den Synchronisationsvorgang abschließt, können Sie in der Metrik **[!UICONTROL Rückstand]** auf der Seite **[!UICONTROL Workflows]** entsprechende Informationen abrufen.
 
-     >[!IMPORTANT]
-     >
-     > Es wird dringend empfohlen, den Integrations-Workflow anzuhalten, wenn Sie Änderungen in Adobe Campaign Standard oder Microsoft Dynamics 365 veröffentlichen. Zu den anwendbaren Änderungen gehören: Aktualisierungen von Ressourcen/Entitäten (und den zugehörigen Feldern), Links, Spalten mit Kennungen, die derzeit von der Integration verwendet werden.
-     >
+    >[!IMPORTANT]
+    >
+    > Es wird dringend empfohlen, den Integrations-Workflow anzuhalten, wenn Sie Änderungen in Adobe Campaign Standard oder Microsoft Dynamics 365 veröffentlichen. Zu den anwendbaren Änderungen gehören: Aktualisierungen von Ressourcen/Entitäten (und den zugehörigen Feldern), Links, Spalten mit Kennungen, die derzeit von der Integration verwendet werden.
+    >
 
 ## Erstellen eines neuen Mappings {#add-a-new-mapping}
 
@@ -74,7 +84,7 @@ Gehen Sie wie folgt vor, um ein neues Mapping zu erstellen:
 
 1. Klicken Sie auf der Seite **[!UICONTROL Microsoft Dynamics 365 zu Campaign]** auf die Schaltfläche **[!UICONTROL Neues Mapping hinzufügen]**.
 
-1. Verwenden Sie die Dropdown-Listen, um zuzuordnende Microsoft Dynamics 365- und Campaign-Tabellen auszuwählen.
+1. Verwenden Sie die Dropdown-Listen, um Microsoft Dynamics 365- und Campaign-Tabellen für das Mapping auszuwählen.
 Die meisten anderen Eingaben auf der Seite hängen davon ab, welche Tabellen Sie auswählen.
 
    ![](assets/do-not-localize/d365-to-acs-ui-page-ingress-choose-tables.png)
@@ -183,7 +193,7 @@ Wenn der Feldname, der Vergleichswert und der Wert für einen bestimmten Eintrag
 
 Sie können entscheiden, wie diese Filter ausgewertet werden, indem Sie das Eingabefeld mit der Bezeichnung **[!UICONTROL Filtervergleichsoperator auswählen]** aktivieren.  Wenn Sie **Und** auswählen, müssen alle Filter wahr sein, damit ein Datensatz an Campaign übertragen wird. Wenn Sie **Oder** auswählen, wird der Datensatz weitergegeben, wenn einer von ihnen als „wahr“ ausgewertet wird.
 
-Die Option **[!UICONTROL Möchten Sie Einträge in Adobe Campaign Standard löschen, die aus Microsoft Dynamics 365 herausgefiltert werden?]** steuert, ob herausgefilterte Einträge aus Campaign gelöscht werden sollen.Wenn Sie **Nein** auswählen, verbleiben die Datensätze in Adobe Campaign. Wenn Sie **Ja** auswählen, werden sie von der Integrationslogik gelöscht.
+Die Option **[!UICONTROL Möchten Sie Einträge in Adobe Campaign Standard löschen, die aus Microsoft Dynamics 365 herausgefiltert werden?]** steuert, ob herausgefilterte Einträge aus Campaign gelöscht werden sollen. Wenn Sie **Nein** auswählen, verbleiben die Datensätze in Adobe Campaign. Wenn Sie **Ja** auswählen, werden sie von der Integrationslogik gelöscht.
 
 >[!NOTE]
 >
@@ -194,9 +204,9 @@ Die Option **[!UICONTROL Möchten Sie Einträge in Adobe Campaign Standard lösc
 
 Beim Konfigurieren eines Mappings können Sie die folgenden zusätzlichen Optionen einrichten:
 
-* Legen Sie die Option **[!UICONTROL Löschvorgänge in Microsoft Dynamics 365 auf Campaign anwenden?]** auf **Ja** fest, wenn Sie Löschvorgänge, die in Microsoft Dynamics 365 stattfinden, an das entsprechende Feld in Adobe Campaign weiterleiten möchten (basierend auf der Zuordnung des Feldnamens).Wählen Sie **Nein** aus, um Löschungen in Microsoft Dynamics 365 zu ignorieren.
+* Legen Sie die Option **[!UICONTROL Löschvorgänge in Microsoft Dynamics 365 auf Campaign anwenden?]** auf **Ja** fest, wenn Sie Löschvorgänge, die in Microsoft Dynamics 365 stattfinden, an das entsprechende Feld in Adobe Campaign weiterleiten möchten (basierend auf der Zuordnung des Feldnamens). Wählen Sie **Nein** aus, um Löschungen in Microsoft Dynamics 365 zu ignorieren.
 
-* Legen Sie die Option **[!UICONTROL Technische Werte in Microsoft Dynamics 365-Auswahllisten verwenden?]** auf **Nein** fest, wenn Sie den mit einer Microsoft Dynamics 365-Auswahlliste verknüpften Anzeigewert an Campaign weiterleiten möchten.Wählen Sie **Ja** aus, um den technischen Wert weiterzuleiten.
+* Legen Sie die Option **[!UICONTROL Technische Werte in Microsoft Dynamics 365-Auswahllisten verwenden?]** auf **Nein** fest, wenn Sie den mit einer Microsoft Dynamics 365-Auswahlliste verknüpften Anzeigewert an Campaign weiterleiten möchten. Wählen Sie **Ja** aus, um den technischen Wert weiterzuleiten.
 
 ## Campaign-Marketing-Ereignisse mit Microsoft Dynamics 365 synchronisieren
 

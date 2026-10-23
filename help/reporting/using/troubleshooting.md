@@ -8,25 +8,34 @@ feature: Reporting
 role: Leader
 level: Intermediate
 exl-id: 0f99a109-2923-4e64-8131-80fcacf79c82
-TQID: https://experienceleague.adobe.com/IZdWRhWkAwgvpZnanpAu6-taR723XFwOxvq3UTcyc-o
+TQID: 'https://experienceleague.adobe.com/IZdWRhWkAwgvpZnanpAu6-taR723XFwOxvq3UTcyc-o'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: f5407121-8933-4ac3-8e06-a9b692a4e88a
+    internal-label: Campaign Standard
 feature_v2:
   - id: c309ee4e-82e4-4f7e-b608-ef345678c34e
+    internal-label: Dynamic reporting
+subfeature_v2:
+  - id: b3a4149f-2b3a-44d1-894e-e3ac4c77fb47
+    internal-label: Reporting interface
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
-source-git-commit: 85d9a6a6a6b20412c2edadfc5ced5f5e248d1ac4
+    internal-label: Troubleshooting
+source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
 workflow-type: tm+mt
-source-wordcount: 1231
+source-wordcount: '1238'
 ht-degree: 100%
-
 ---
-
 # Fehlerbehebung{#troubleshooting}
 
 In diesem Abschnitt finden Sie häufig gestellte Fragen zu dynamischen Berichten.
@@ -211,16 +220,16 @@ In den folgenden Fällen wird eine Diskrepanz zwischen der Spaltentitelnummer un
 
   Beispiel:
 
-   * Wenn Profil A eine E-Mail an drei verschiedenen Tagen öffnet, wird A in der Aufschlüsselung nach Tag in drei Zeilen angezeigt. In der Kopfzeile wird A jedoch als 1 gezählt.
+  * Wenn Profil A eine E-Mail an drei verschiedenen Tagen öffnet, wird A in der Aufschlüsselung nach Tag in drei Zeilen angezeigt. In der Kopfzeile wird A jedoch als 1 gezählt.
 
-   * Wenn Profil A am selben Tag auf drei verschiedene Links in einer E-Mail klickt, wird A für die Aufschlüsselung nach Tracking-URL in drei Zeilen angezeigt. In der Kopfzeile wird A jedoch als 1 gezählt. Dasselbe gilt für Aufschlüsselungen nach Gerät und Browser.
+  * Wenn Profil A am selben Tag auf drei verschiedene Links in einer E-Mail klickt, wird A für die Aufschlüsselung nach Tracking-URL in drei Zeilen angezeigt. In der Kopfzeile wird A jedoch als 1 gezählt. Dasselbe gilt für Aufschlüsselungen nach Gerät und Browser.
 
 * **Öffnungsmetriken**: Die Anzahl der Öffnungen wird durch die Aggregation der Summe der tatsächlichen Öffnungsereignisse und der Einzelklickereignisse (pro Empfängerkennung) ermittelt. Dabei werden Fälle ausgeschlossen, in denen kein Öffnungsereignis aufgetreten ist, da es ohne ein Öffnungsereignis nicht möglich ist, auf einen E-Mail-Link zu klicken.
 
   Beispiel:
 
-   * Wenn Profil A eine nachverfolgte E-Mail öffnet (mit URL U1), wird dies als Öffnungsereignis registriert, wobei die URL als Null aufgezeichnet wird. Beim späteren Klicken auf U1 wird ein Klickereignis generiert. Obwohl der Klick von A auf U1 auch als Öffnungsereignis gezählt wird, gibt es kein spezifisches Öffnungsereignis für U1. Daher wird A nur einmal in der Anzahl der Einzelöffnungen gezählt.
+  * Wenn Profil A eine nachverfolgte E-Mail öffnet (mit URL U1), wird dies als Öffnungsereignis registriert, wobei die URL als Null aufgezeichnet wird. Beim späteren Klicken auf U1 wird ein Klickereignis generiert. Obwohl der Klick von A auf U1 auch als Öffnungsereignis gezählt wird, gibt es kein spezifisches Öffnungsereignis für U1. Daher wird A nur einmal in der Anzahl der Einzelöffnungen gezählt.
 
-   * Profil R öffnet eine E-Mail am ersten Tag, was als Öffnungsereignis registriert wird, und klickt auf einen Link. In den nächsten zwei Tagen öffnet R die E-Mail erneut und klickt wieder auf den Link, wodurch jeden Tag ein Klickereignis generiert wird. Während die Interaktion von R täglich in der Zahl der Öffnungen verfolgt wird, wird R im Spaltentitel nur einmal gezählt, da der Schwerpunkt auf eindeutigen Interaktionen liegt.
+  * Profil R öffnet eine E-Mail am ersten Tag, was als Öffnungsereignis registriert wird, und klickt auf einen Link. In den nächsten zwei Tagen öffnet R die E-Mail erneut und klickt wieder auf den Link, wodurch jeden Tag ein Klickereignis generiert wird. Während die Interaktion von R täglich in der Zahl der Öffnungen verfolgt wird, wird R im Spaltentitel nur einmal gezählt, da der Schwerpunkt auf eindeutigen Interaktionen liegt.
 
 * **Negiertes Ereignis**: In Berichten beschreibt ein negiertes Ereignis Versandversuche, die ursprünglich als erfolgreich gekennzeichnet wurden, nach weiteren Zustellversuchen jedoch letztendlich fehlgeschlagen sind. Diese werden durch die Anzahl „-1“ angegeben. Um Verwirrung zu vermeiden, wird diese negative Anzahl aus den angezeigten Versandmetriken ausgeschlossen. Daher stimmt die Summe aller Zeilen für die Versandmetrik möglicherweise nicht mit der Spaltentitelnummer überein.
