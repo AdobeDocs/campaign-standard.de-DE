@@ -29,7 +29,7 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1068'
 ht-degree: 100%
 ---
@@ -154,6 +154,6 @@ Weiterführende Informationen zum Veröffentlichen von Landingpages finden Sie i
 
 In diesem Video wird gezeigt, wie man eine Landingpage erstellt und bearbeitet.
 
->[!VIDEO](https://video.tv.adobe.com/v/35471?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/24093?quality=12)
 
 Weitere Anleitungsvideos zu Campaign Standard finden Sie [hier](https://experienceleague.adobe.com/docs/campaign-standard-learn/tutorials/overview.html?lang=de).

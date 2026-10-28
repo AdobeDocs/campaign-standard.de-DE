@@ -35,9 +35,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '584'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe Campaign Standard – Dokumentation {#campaign-standard-documentation}
 
@@ -133,9 +133,9 @@ Erfahren Sie, wie Sie Daten zwischen Campaign und der Echtzeit-Kundendatenplattf
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td><strong>Nützliche Seiten</strong><br/>
-<a href="https://experienceleague.adobe.com/docs/campaign-standard-learn/tutorials/overview.html?lang=de" target="_blank">Tutorials</a> - <a href="https://helpx.adobe.com/de/legal/product-descriptions/campaign-standard.html" target="_blank">Produktbeschreibung</a> - <a href="rn/using/deprecated-features.md">Eingestellte und entfernte Funktionen</a> - <a href="rn/using/release-planning.md">Versionsplanung</a> - <a href="administration/using/cnil-pixel-tracking.md">CNIL-Anleitung zu E-Mail-Tracking-Pixeln</a>
+<a href="https://experienceleague.adobe.com/docs/campaign-standard-learn/tutorials/overview.html?lang=de" target="_blank">Tutorials</a> – <a href="https://helpx.adobe.com/de/legal/product-descriptions/campaign-standard.html" target="_blank">Produktbeschreibung</a> – <a href="rn/using/deprecated-features.md">Eingestellte und entfernte Funktionen</a> – <a href="rn/using/release-planning.md">Versionsplanung</a> – <a href="administration/using/cnil-pixel-tracking.md">CNIL-Anleitung zu E-Mail-Tracking-Pixeln</a>
 </td>
 <td><strong>Technische Ressourcen</strong><br/>
-<a href="integrating/using/about-adobe-experience-cloud-triggers.md">Experience Cloud-Trigger </a> - <a href="api/using/get-started-apis.md">Campaign-APIs</a> - <a href="https://helpx.adobe.com/de/campaign/kb/acs-article-list.html" target="blank">Technische Hinweise</a> - <a href="https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de" target="_blank">Control Panel-Dokumentation</a>
+<a href="integrating/using/about-adobe-experience-cloud-triggers.md">Experience Cloud-Trigger</a> – <a href="api/using/get-started-apis.md">Campaign-APIs</a> – <a href="https://helpx.adobe.com/de/campaign/kb/acs-article-list.html" target="blank">Technische Hinweise</a> – <a href="https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de" target="_blank">Control Panel-Dokumentation</a>
 </td>
 </tr></table>

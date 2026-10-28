@@ -30,7 +30,7 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1268'
 ht-degree: 100%
 ---
@@ -49,7 +49,7 @@ Dies sind die wichtigsten Schritte zum Erstellen und Gestalten eines neuen E-Mai
 1. Sehen Sie sich die E-Mail in der Vorschau an.
 1. Speichern Sie den Inhalt und fahren Sie mit der Nachricht fort, nachdem Sie eine Zielgruppe definiert und den Versandzeitpunkt festgelegt haben.
 
-Sehen Sie sich dazu auch dieses [Einführungsvideo](https://video.tv.adobe.com/v/330101/?captions=ger&autoplay=true&hidetitle=true) an.
+Sehen Sie sich dazu auch dieses [Einführungsvideo](https://video.tv.adobe.com/v/22771/?autoplay=true&hidetitle=true) an.
 
 >[!NOTE]
 >

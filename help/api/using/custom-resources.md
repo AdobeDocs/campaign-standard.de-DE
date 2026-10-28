@@ -24,7 +24,7 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '217'
 ht-degree: 100%
 ---
@@ -89,4 +89,4 @@ Weiterführende Informationen zur Datenmodellerweiterung finden Sie in der Campa
 
 * [Konzepte von Datenmodellen](../../developing/using/data-model-concepts.md)
 * [Die API erweitern](../../developing/using/about-extending-the-api.md)
-* [Relationen mit anderen Ressourcen definieren](https://helpx.adobe.com/de/campaign/standard/developing/using/configuring-the-resource-s-data-structure.html#defining-links-with-other-resources)
+* [Verknüpfungen mit anderen Ressourcen definieren](https://helpx.adobe.com/de/campaign/standard/developing/using/configuring-the-resource-s-data-structure.html#defining-links-with-other-resources)

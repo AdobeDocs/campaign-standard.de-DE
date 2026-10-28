@@ -24,9 +24,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '317'
-ht-degree: 79%
+ht-degree: 100%
 ---
 # Über die Planung von Sendungen{#about-scheduling-messages}
 
@@ -48,7 +48,7 @@ Unter **[!UICONTROL Planung]** können Sie Versandoptionen für E-Mails, SMS-Nac
 
   Sie können den Versand vorbereiten und bestätigen, die Nachrichten werden aber erst zum ausgewählten Zeitpunkt gesendet. Informationen zur Vorbereitung und Validierung des Versands finden Sie in den Abschnitten [Versandvorbereitung](../../sending/using/preparing-the-send.md) und [Versand bestätigen](../../sending/using/confirming-the-send.md).
 
-  Mithilfe der Dropdown-Liste **[!UICONTROL Zeitzone des Kontaktdatums]** können Sie die für den Versand zu berücksichtigende Zeitzone anpassen. Wenn Sie beispielsweise 9:00 Uhr im Feld **[!UICONTROL Versand starten von]** eingeben und in der Dropdown-Liste **[!UICONTROL Zeitzone des Kontaktdatums“ Brüssel, Kopenhagen, Madrid, Paris (GMT+1)]**, erhalten alle Empfänger die Nachricht um 9:00 Uhr Pariser Zeit. Daher erhält ein Empfänger in Moskau (GMT+3) die Nachricht um 11:00 Uhr Moskauer Zeit.
+  Mithilfe der Dropdown-Liste **[!UICONTROL Zeitzone des Kontaktdatums]** können Sie die für den Versand zu berücksichtigende Zeitzone anpassen. Wenn Sie beispielsweise im Feld **[!UICONTROL Start des Versands am]** 9:00 Uhr eingeben und in der Dropdown-Liste **[!UICONTROL Zeitzone des Kontaktdatums]** Brüssel, Kopenhagen, Madrid, Paris (GMT+1) auswählen, erhalten alle Empfangenden die Nachricht um 9:00 Uhr Pariser Zeit. Daher erhält eine Person in Moskau (GMT+3) die Nachricht um 11:00 Uhr Moskauer Zeit.
 
   Aktivieren Sie die Option **[!UICONTROL Vor dem Nachrichtenversand Bestätigung einholen]**, wenn Sie den tatsächlichen Versand der Nachrichten von einer manuellen Bestätigung abhängig machen möchten. Standardmäßig ist diese Option aktiviert.
 

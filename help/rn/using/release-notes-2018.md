@@ -59,9 +59,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '5533'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # Versionshinweise 2018{#release-notes}
 
@@ -343,7 +343,7 @@ _Benutzerdefinierte Ressourcen_
  <tbody> 
   <tr> 
    <td> EU-Datenschutz-Grundverordnung (DSGVO)<br /> </td> 
-   <td> Die DSGVO ist das neue Datenschutzgesetz der Europäischen Union (EU), das die Datenschutzanforderungen harmonisiert und modernisiert und ab dem 25. Mai 2018 in Kraft tritt. Die DSGVO gilt für Adobe Campaign-Kundinnen und -Kunden, die Daten von betroffenen Personen erfassen, die in der EU wohnhaft sind.<br /> Aus diesem Grund möchten wir als Auftragsverarbeiter Ihnen als Datenverantwortlichen zusätzlich zu den bereits in Adobe Campaign verfügbaren Datenschutzoptionen (Einverständnisverwaltung, Einstellungen für die Datenbeibehaltung und Benutzerrollen etc.) weitere Funktionen bereitstellen, mit deren Hilfe Sie DSGVO-konformes Verhalten sicherstellen können:<br /> 
+   <td> Die DSGVO ist die neue Datenschutz-Grundverordnung der Europäischen Union (EU), die die Anforderungen an den Datenschutz harmonisiert und modernisiert und am 25. Mai 2018 in Kraft tritt. Die DSGVO gilt für Adobe Campaign-Kundinnen und -Kunden, die Daten von betroffenen Personen erfassen, die in der EU wohnhaft sind.<br /> Aus diesem Grund möchten wir als Auftragsverarbeiter Ihnen als Datenverantwortlichen zusätzlich zu den bereits in Adobe Campaign verfügbaren Datenschutzoptionen (Einverständnisverwaltung, Einstellungen für die Datenbeibehaltung und Benutzerrollen etc.) weitere Funktionen bereitstellen, mit deren Hilfe Sie DSGVO-konformes Verhalten sicherstellen können:<br /> 
     <ul> 
      <li> Recht auf Zugriff: Die betroffene Person hat das Recht, eine Kopie ihrer personenbezogenen Daten zu erhalten, die vom Datenverantwortlichen erfasst werden. Hierzu zählen unter Umständen auch die in Adobe Campaign gespeicherten Daten. </li> 
      <li> Recht auf Löschung: Die betroffene Person hat das Recht, seine personenbezogenen Daten, die vom Datenverantwortlichen erfasst werden, löschen zu lassen. Hierzu zählen unter Umständen auch die in Adobe Campaign gespeicherten Daten. </li> 
@@ -357,7 +357,7 @@ _Benutzerdefinierte Ressourcen_
      <li> Erstellung und Speicherung einer E-Mail Inhaltsvorlage und Verwendung gespeicherter Vorlagen zur Vereinfachung der E-Mail-Erstellung </li> 
      <li> Erstellen und Speichern von Inhaltsfragmenten (z. B. Kopf- und Fußzeile, Artikel) zur Optimierung der Inhaltserstellung und Sicherstellung der Markenkonsistenz </li> 
      <li> Nahtloser Wechsel zwischen der Erstellung in der Drag &amp; Drop-Benutzeroberfläche und der direkten Bearbeitung von HTML-Code einer E-Mail per Tastendruck </li> 
-    </ul> Creative Designer für E-Mails ist nur auf Englisch verfügbar.<br /> Weitere Informationen finden Sie in der <a href="../../designing/using/designing-content-in-adobe-campaign.md">detaillierten Dokumentation</a> und in diesem <a href="https://www.youtube.com/watch?time_continue=1&v=5S_6A4fsfms">Video</a>.<br /> </td> 
+    </ul> Creative Designer für E-Mails ist nur auf Englisch verfügbar.<br /> Weitere Informationen finden Sie in der <a href="../../designing/using/designing-content-in-adobe-campaign.md">detaillierten Dokumentation</a> und in diesem <a href="https://www.youtube.com/watch?time_continue=1&amp;v=5S_6A4fsfms">Video</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> Versand mehrsprachiger Push-Sendungen<br /> </td> 
@@ -505,7 +505,7 @@ Probleme könnten auftreten, wenn Links zur kontextuellen Hilfe auf der Campaign
   </tr> 
   <tr> 
    <td> Neue Push-Funktionen<br /> </td> 
-   <td> Push-Nachrichtenvorschau – Zeigen Sie Push-Benachrichtigungen auf iOS- und Android-Geräten im Inhaltseditor für Push-Benachrichtigungen in der Vorschau an, um genau zu sehen, was Ihren Empfangenden angezeigt wird, bevor Sie den Versand testen oder ausführen.<br /> Lesen Sie für weiterführende Informationen das <a href="../../channels/using/preparing-and-sending-a-push-notification.md#preparing-the-notification">entsprechende Handbuch</a>.<br /> Inhalt verfügbar – Wenn Apps über einen längeren Zeitraum hinweg nicht geöffnet werden, sind ihre Daten möglicherweise veraltet. Folglich müssen die Daten bei der nächsten Öffnung der App aktualisiert oder ersetzt werden, was zu einer Verzögerung bei der Verwendung der App führen kann. Durch die zusätzliche Unterstützung verfügbarer Inhalte können Adobe Campaign-Benutzende ihre Mobile App aufwecken, um bei der Zustellung einer Push-Benachrichtigung die Daten im Hintergrund zu aktualisieren. Dies ermöglicht eine größere Konsistenz und Kontrolle über das In-App-Erlebnis eines Benutzenden.<br /> Veränderlicher Inhalt – Dank der zusätzlichen Unterstützung von veränderlichen Inhalten können Adobe Campaign-Benutzende nun ihre App-Erweiterungen nutzen, um den Inhalt oder die Darstellung eingehender Push-Benachrichtigungen weiter anzupassen, die von Adobe Campaign gesendet wurden. Mit der Funktion „Veränderlicher Inhalt“ haben Sie beispielsweise folgende Möglichkeiten: <br /> 
+   <td> Push-Nachrichtenvorschau – Zeigen Sie Push-Benachrichtigungen auf iOS- und Android-Geräten im Inhaltseditor für Push-Benachrichtigungen in der Vorschau an, um genau zu sehen, was Ihren Empfangenden angezeigt wird, bevor Sie den Versand testen oder ausführen.<br /> Lesen Sie für weiterführende Informationen das <a href="../../channels/using/preparing-and-sending-a-push-notification.md#preparing-the-notification">entsprechende Handbuch</a>.<br /> Inhalt verfügbar – Wenn Apps über einen längeren Zeitraum hinweg nicht geöffnet werden, sind ihre Daten möglicherweise veraltet. Folglich müssen die Daten bei der nächsten Öffnung der App aktualisiert oder ersetzt werden, was zu einer Verzögerung bei der Verwendung der App führen kann. Mit der Funktion „Inhalt verfügbar“ können Benutzende von Adobe Campaign ihre App aktivieren, damit ihre Daten beim Senden einer Push-Benachrichtigung im Hintergrund aktualisiert werden. So lassen sich Konsistenz und Kontrolle über das In-App-Erlebnis der Benutzenden verbessern.<br /> Veränderlicher Inhalt – Dank der zusätzlichen Unterstützung von veränderlichen Inhalten können Adobe Campaign-Benutzende nun ihre App-Erweiterungen nutzen, um den Inhalt oder die Darstellung eingehender Push-Benachrichtigungen weiter anzupassen, die von Adobe Campaign gesendet wurden. Mit der Funktion „Veränderlicher Inhalt“ haben Sie beispielsweise folgende Möglichkeiten: <br /> 
     <ul> 
      <li> In einem verschlüsselten Format gesendete Daten entschlüsseln </li> 
      <li> Bilder oder andere Mediendateien herunterladen und als Anhänge zu einer Benachrichtigung hinzufügen </li> 

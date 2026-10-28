@@ -27,9 +27,9 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '663'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Barrierefreiheit in Adobe Campaign Standard {#accessibility-acs}
 
@@ -49,7 +49,7 @@ Es wurde versucht, in der Benutzeroberfläche von Adobe Campaign Standard genüg
 
   ![](assets/accessibility_2.png)
 
-* Hilfeinhalt und Textkörper im Programm wurden aktualisiert, um ein Kontrastverhältnis von 4,5:1 zu erreichen.
+* Hilfeinhalte und Textkörper in der Anwendung wurden aktualisiert, um ein Kontrastverhältnis von 4,5:1 zu erzielen.
 
 * Die Symbole zum Aussetzen und Abbrechen von Workflows wurden aktualisiert, um den Kontrast zwischen Hintergrund und Vordergrund zu verbessern.
 
