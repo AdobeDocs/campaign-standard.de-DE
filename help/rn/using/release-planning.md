@@ -27,9 +27,9 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '417'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Versionsplanung {#release-planning}
 
@@ -39,13 +39,13 @@ Mit jeder neuen Version werden alle Adobe Campaign Standard-Instanzen aktualisie
 
 Aktualisierungen werden in zwei Schritten bereitgestellt. Zuerst werden Staging-Instanzen aktualisiert, damit Sie neue Funktionen testen und Ihre Konfiguration bei Bedarf anpassen können. Danach werden die Produktionsinstanzen aktualisiert.
 
-Alle Veröffentlichungsdaten können sich ändern: Besuchen Sie diese Seite regelmäßig, um nach Updates zu suchen. Umgebungsaktualisierungen erfolgen in mehreren Schüben. Details zu den Terminen werden Kunden per E-Mail mitgeteilt.
+Alle Veröffentlichungsdaten können sich ändern: Besuchen Sie diese Seite regelmäßig, um nach Updates zu suchen. Updates der Umgebung erfolgen in Schüben. Details zu den Terminen werden Kunden per E-Mail mitgeteilt.
 
 ## Version 26.3 {#release-26-3-release}
 
 Weitere Informationen zu dieser Version werden den [Versionshinweisen](release-notes.md) hinzugefügt, sobald die Aktualisierungen der Staging-Umgebungen beginnen.
 
-Die Upgrade-Daten für Version 26.3 sind noch nicht verfügbar. Besuchen Sie diese Seite regelmäßig, um nach Updates zu suchen.
+Die Upgrade-Termine für Version 26.3 sind noch nicht verfügbar. Besuchen Sie diese Seite regelmäßig, um nach Updates zu suchen.
 
 ## Fragen und Antworten {#questions-and-answers}
 

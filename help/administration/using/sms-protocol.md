@@ -33,9 +33,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '8720'
-ht-degree: 99%
+ht-degree: 100%
 ---
 # Protokoll und Einstellungen des SMS-Connectors {#sms-connector-protocol}
 
@@ -857,13 +857,13 @@ Auch wenn Sie die Logs nicht selbst überprüfen können, kann der Support Ihnen
 * **Senden von SMS mit allen Arten von Zeichen**
 Wenn Sie eine SMS mit Nicht-GSM- oder Nicht-ASCII-Zeichen senden müssen, versuchen Sie, einige Nachrichten mit möglichst vielen verschiedenen Zeichen zu senden. Wenn Sie eine benutzerdefinierte Zeichen-Mapping-Tabelle einrichten, senden Sie mindestens eine SMS für alle möglichen `data_coding`-Werte.
 
-* **Sicherstellen, dass SR ordnungsgemäß verarbeitet werden**
-Die SMS sollte im Versandprotokoll als empfangen markiert sein. Das Versandlog sollte erfolgreich sein und wie folgt aussehen:
+* **Überprüfen, ob SR ordnungsgemäß verarbeitet wurden**
+Die SMS sollte im Versandlog als empfangen gekennzeichnet werden. Das Versandlog sollte erfolgreich sein und wie folgt aussehen:
   `SR yourProvider stat=DELIVRD err=000|#MESSAGE`
   Vergewissern Sie sich, dass Sie den Namen des Versand-Providers geändert haben. Das Versandlog sollte in Produktionsumgebungen niemals **SR Generic** enthalten.
 
-* **Prüfen, ob MO verarbeitet werden**
-Wenn Sie MO verarbeiten müssen (automatische Antworten, Speicherung von MO in der Datenbank usw.) Versuchen Sie, einige Tests durchzuführen. Senden Sie einige SMS für alle automatischen Antwortschlüsselwörter und prüfen Sie, ob die Antwort schnell genug ist, also nicht länger als ein paar Sekunden dauert.
+* **Überprüfen, ob MO verarbeitet werden**
+Wenn Sie MO verarbeiten müssen (automatische Antworten, MO-Speicherung in der Datenbank usw.), versuchen Sie, einige Tests durchzuführen. Senden Sie einige SMS für alle automatischen Antwortschlüsselwörter und prüfen Sie, ob die Antwort schnell genug ist, also nicht länger als ein paar Sekunden dauert.
 Prüfen Sie im Protokoll, ob Adobe Campaign mit einem erfolgreichen `DELIVER_SM_RESP` (command_status=0) antwortet.
 
 ### Überprüfen der PDUs {#check-pdus}

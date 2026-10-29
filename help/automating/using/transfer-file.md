@@ -32,9 +32,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1323'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Dateiübertragung{#transfer-file}
 
@@ -165,7 +165,7 @@ Das Microsoft Azure Blob-Protokoll erlaubt Ihnen Zugriff auf einen Blob in einem
 ### Konfiguration mit Dateien, die auf dem Adobe Campaign-Server vorhanden sind {#files-server-configuration-wf}
 
 Das Protokoll **[!UICONTROL Auf dem Adobe Campaign-Server vorhandene Datei(en)]** entspricht dem Repository, das die abzurufenden Dateien enthält.
-Metazeichen oder Platzhalter (z. B. &#42; oder ?) Kann zum Filtern von Dateien verwendet werden.
+Metazeichen oder Platzhalter (zum Beispiel &#42; oder ?) können zum Filtern von Dateien verwendet werden.
 
 Wählen Sie aus, ob Sie einen **[!UICONTROL Dateipfad definieren]** oder einen **[!UICONTROL dynamischen Dateipfad verwenden]** möchten.
 Mit der Option **[!UICONTROL Dynamischen Dateipfad verwenden]** können Sie einen Standardausdruck und Ereignisvariablen verwenden, um den Dateinamen für die Übertragung zu personalisieren. Weitere Informationen hierzu finden Sie auf [dieser Seite](../../automating/using/customizing-workflow-external-parameters.md).

@@ -28,9 +28,9 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '523'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Über die Integration von Campaign mit Audience Manager oder People Core Service{#about-campaign-audience-manager-or-people-core-service-integration}
 
@@ -52,7 +52,7 @@ Die Integration unterstützt zwei Typen von Adobe Experience Cloud-Kennungen:
 
   Unter der Voraussetzung, dass sie denselben CNAME aufweisen, erkennen die anderen Lösungen der Adobe Marketing Cloud diese Kennung.
 
-* **Declared ID**: Dieser Kennungstyp ermöglicht die Abstimmung beliebiger Datentypen mit Elementen der Adobe Campaign-Datenbank. Sie wird in Adobe Campaign als vordefinierter Abstimmschlüssel dargestellt. Beim Datenaustausch werden die Adobe Campaign-Datenbankkennungen in einen Hash-Wert umgewandelt. Diese Hash-IDs werden dann mit den Hash-IDs der Adobe Marketing Cloud-Zielgruppe verglichen, die am Import oder Export beteiligt ist.
+* **Declared ID**: Dieser Kennungstyp ermöglicht die Abstimmung beliebiger Datentypen mit Elementen der Adobe Campaign-Datenbank. Sie wird in Adobe Campaign als vordefinierter Abstimmschlüssel dargestellt. Beim Datenaustausch werden die Kennungen der Adobe Campaign-Datenbank gehasht. Diese gehashten Kennungen werden dann mit den gehashten Kennungen der am Import oder Export beteiligten Adobe Marketing Cloud-Zielgruppe verglichen.
   <br>Diese Integration unterstützt reguläre Declared IDs, Declared IDs mit Hash-Kennung und verschlüsselte Declared IDs.
 
   >[!NOTE]

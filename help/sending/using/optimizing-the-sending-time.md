@@ -27,9 +27,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '306'
-ht-degree: 73%
+ht-degree: 100%
 ---
 # Versandzeitpunkt optimieren{#optimizing-the-sending-time}
 
@@ -48,11 +48,11 @@ Mehrere Optionen sind verfügbar:
 
 * **[!UICONTROL Keine Optimierung]**: Der Versandzeitpunkt basiert auf der Zeitzone des Benutzers.
 
-  Wenn Ihre Zeitzone beispielsweise GMT+1 lautet und Sie 9:00 Uhr im Feld **[!UICONTROL Versand starten von]** eingeben, erhält ein Empfänger in der Zeitzone GMT+3 die Nachricht um 11:00 Uhr Ortszeit für diesen Empfänger.
+  Wenn Ihre Zeitzone beispielsweise GMT+1 ist und Sie 9:00 Uhr in das Feld **[!UICONTROL Start des Versands am]** eingeben, erhält eine Person in der Zeitzone GMT+3 die Nachricht um 11:00 Uhr Ortszeit.
 
-* **[!UICONTROL In der Zeitzone des Empfängers senden]**: Alle Empfänger erhalten die Nachricht unter Berücksichtigung ihrer Zeitzone.
+* **[!UICONTROL In der Zeitzone des Empfängers senden]**: Alle Empfangenden erhalten die Nachricht unter Berücksichtigung ihrer Zeitzone.
 
-  Wenn Sie beispielsweise 9:00 Uhr im Feld **[!UICONTROL Versand starten von]** eingeben, erhält ein Empfänger in der Zeitzone GMT+3 die Nachricht um 9:00 Uhr Ortszeit für diesen Empfänger.
+  Wenn Sie beispielsweise 9:00 Uhr in das Feld **[!UICONTROL Start des Versands am]** eingeben, erhält eine Person in der Zeitzone GMT+3 die Nachricht um 9:00 Uhr Ortszeit.
 
   Siehe [Nachrichten in der Zeitzone des Empfängers senden](../../sending/using/sending-messages-at-the-recipient-s-time-zone.md).
 

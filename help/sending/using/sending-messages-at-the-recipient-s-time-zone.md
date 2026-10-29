@@ -30,9 +30,9 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '424'
-ht-degree: 81%
+ht-degree: 100%
 ---
 # Nachrichten in der Zeitzone des Empfängers senden{#sending-messages-at-the-recipient-s-time-zone}
 
@@ -44,7 +44,7 @@ Wenn bei einer Kampagne das Datum und die Uhrzeit wichtig sind, können Sie den 
 
 Zum Senden einer Nachricht in der Zeitzone des Empfängers können Sie auch die Aktivität **[!UICONTROL Planung]** in einem Workflow verwenden. Weiterführende Informationen hierzu finden Sie auf dieser [Seite](../../automating/using/scheduler.md).
 
-Im folgenden Beispiel möchten wir allen Kunden auf der ganzen Welt einen nur am Valentinstag gültigen Gutschein-Code senden. Um ausreichend Zeit für die Verwendung während des Tages zu haben, müssen alle Kunden Ihre Nachricht am 14. Februar um 8:00 Uhr je nach ihrer Zeitzone erhalten.
+Im folgenden Beispiel möchten wir allen Kunden auf der ganzen Welt einen nur am Valentinstag gültigen Gutschein-Code senden. Damit im Laufe des Tages ausreichend Zeit zur Nutzung bleibt, muss die gesamte Kundschaft Ihre Nachricht je nach Zeitzone am 14. Februar um 8:00 Uhr erhalten.
 
 1. Beginnen Sie mit der Erstellung Ihres Versands – in unserem Fall einer E-Mail – im Tab **[!UICONTROL Marketing-Aktivitäten]**. Weiterführende Informationen zur Versanderstellung finden Sie in diesem [Abschnitt](../../channels/using/creating-an-email.md).
 1. Klicken Sie nach der Erstellung Ihrer Valentinstags-E-Mail auf **[!UICONTROL Erstellen]**, um das Versand-Dashboard zu öffnen. Weiterführende Informationen zur Erstellung von E-Mails finden Sie auf dieser [Seite](../../designing/using/personalization.md#example-email-personalization).
@@ -55,7 +55,7 @@ Im folgenden Beispiel möchten wir allen Kunden auf der ganzen Welt einen nur am
 
    ![](assets/send-time_opt_valentine_2.png)
 
-1. Wählen Sie die Option **[!UICONTROL Nachrichtenversand am unten angegebenen Datum]** aus. Legen Sie dann im Feld **[!UICONTROL Versand starten von]** das Kontaktdatum fest, in unserem Fall den 14. Februar um 8:00 Uhr, sodass jeder Empfänger es am Valentinstag erhält.
+1. Wählen Sie die Option **[!UICONTROL Nachrichtenversand am unten angegebenen Datum]** aus. Legen Sie dann im Feld **[!UICONTROL Start des Versands am]** das Kontaktdatum fest, in unserem Fall den 14. Februar um 8:00 Uhr, sodass alle Empfangenden die Nachricht am Valentinstag erhalten.
 
    ![](assets/send-time_opt_valentine.png)
 
@@ -73,4 +73,4 @@ Im folgenden Beispiel möchten wir allen Kunden auf der ganzen Welt einen nur am
 
    ![](assets/send-time_opt_valentine_4.png)
 
-Unabhängig davon, wo sie sich befinden, erhalten alle Empfänger die Nachricht am 14. Februar um 8:00 Uhr Ortszeit.
+Unabhängig davon, wo sie sich befinden, erhalten alle Empfangenden die Nachricht am 14. Februar um 8:00 Uhr Ortszeit.

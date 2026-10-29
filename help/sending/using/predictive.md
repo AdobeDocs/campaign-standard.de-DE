@@ -33,9 +33,9 @@ topic_v2:
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1129'
-ht-degree: 97%
+ht-degree: 100%
 ---
 # Prädiktive Benutzerinteraktionsfunktionen {#journey-ai}
 
@@ -67,7 +67,7 @@ Innerhalb des prädiktiven Sendezeit-Optimierungsmodells gibt es zwei Untermodel
 
 Ausgabedetails
 
-* Berechnet die beste Tageszeit für den Versand einer E-Mail an den sieben Wochentagen in Intervallen von einer Stunde (z. B.: 9:00 Uhr, 10:00 Uhr, 11:00 Uhr)
+* Berechnet die beste Tageszeit für den Versand einer E-Mail an den sieben Wochentagen in Intervallen von einer Stunde (z. B. 9:00 Uhr, 10:00 Uhr, 11:00 Uhr)
 * Das Modell zeigt den besten Tag der Woche und die beste Stunde an diesem Tag an.
 * Jede optimale Zeit wird zweimal berechnet: einmal zur Maximierung der Öffnungsrate und einmal zur Maximierung der Klickrate.
 * Es werden 16 Felder angegeben (14 für die Wochentage und 2 für die ganze Woche):
