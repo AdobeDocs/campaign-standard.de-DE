@@ -6,12 +6,10 @@ title: Campaign Standard – Handbuch
 breadcrumb-title: Campaign Standard – Dokumentation
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Adobe Campaign Standard – Dokumentation {#using}
 
 + [Dokumentation zu Campaign Standard](campaign-standard-home.md)
@@ -181,7 +179,7 @@ ht-degree: 100%
     + [Nachrichten tracken](sending/using/tracking-messages.md)
     + [Archivieren mit E-Mail-BCC](sending/using/archiving.md)
   + Nachrichten beobachten {#monitoring-messages}
-    + [Sendungen überwachen](sending/using/monitoring-a-delivery.md)
+    + [Versand überwachen](sending/using/monitoring-a-delivery.md)
     + [Warnungen bei Zustellproblemen erhalten](sending/using/receiving-alerts-when-failures-happen.md)
     + [Ursachen von fehlgeschlagenen Sendungen](sending/using/understanding-delivery-failures.md)
     + [Funktionsweise der Quarantäneverwaltung](sending/using/understanding-quarantine-management.md)
